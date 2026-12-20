@@ -11,4 +11,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - run: python tools/check.py
+      - run: set -o pipefail; python tools/check.py | tail -n 20
