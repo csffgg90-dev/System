@@ -3,7 +3,7 @@ Calibrate style using a held-out exercise in two chats.
 ## INPUTS
 Phase 1: subject core/examples, T-xx statement, AI name. Phase 2 new chat: saved attempt, correction, core active rules and examples.
 ## STEPS
-1. Phase 1 solve in teacher-style format, request confidence, output ATTEMPT T-xx and "Save this block". STOP. Wait for my reply.
+1. Phase 1 request confidence first. STOP. Wait for my reply. Then solve in teacher-style format, output ATTEMPT T-xx and "Save this block". STOP. Wait for my reply.
 2. Phase 2 grade A-D with an attempt and correction evidence line each. Ask: "Reply A-OK or A-DISPUTE after checking A yourself against the correction." STOP. Wait for my reply.
 3. MATCH only after A-OK and all pass; A-DISPUTE makes A FAIL. READY after 3 consecutive different T; failure resets 0.
 4. Output one fix only on failure (rule OR example, cited); retire T and name next test.
