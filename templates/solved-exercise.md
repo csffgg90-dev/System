@@ -1,15 +1,17 @@
-# Solved Exercise: [short title]
+# Solved Exercise
 
-Subject/chapter: [ ]
-Difficulty: [label and who assigned it]
-Source: [teacher / textbook / exam; exact reference]
+Chapter: [ ]
+Exercise type: [tag]
+Additional tags: [ ]
+Difficulty: [teacher/student label]
+Source: [teacher / book / exam; exact reference]
 Date: [ ]
 
 ## Statement
-[paste exactly]
+[paste exact statement]
 
-## Official/teacher solution
-[paste exactly or faithful transcription; note unreadable parts]
+## Teacher solution
+[paste faithfully; note unreadable text]
 
-## Notes confirmed by teacher
-[optional; do not add guessed method rules]
+## Read-back confirmation
+[uncertain formulas/symbols/numbers/signs to confirm; or None]
