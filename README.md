@@ -1,27 +1,30 @@
-# Bac1 Study Kit — Schema v2
+# Bac1 Study Kit — Schema v3
 
-Free-plan context engineering, not training. Profile stays blank until you fill it. Every chat starts by pasting the state block.
+Free-plan context engineering, not training or fine-tuning. Prompts are generated: edit `src/`, run `tools/build.py`; never hand-edit generated prompts.
 
 ## Profile
 - Track:
 - Subjects:
 - Language:
+- AI tool(s):
 
 ## First-match decision tree
 1. Profile empty → fill it.
-2. No ACTIVE RULES → SETUP: `prompts/session-starter.md`, `prompts/ingest-lesson.md`, `prompts/ingest-solved-exercise.md`, `prompts/extract-method.md`; teacher-check; fill core.
-3. Calibration not READY → starter + `prompts/calibration-test.md` (two phases, separate chats).
+2. No ACTIVE RULES → setup: starter, lesson ingestion, solved-exercise ingestion, extract method, teacher answers, then core.
+3. Calibration not READY for this AI → LEARN, REVIEW and QUIZ work normally; solved exercises carry the UNCALIBRATED banner; run calibration-test when ≥3 active tests exist.
 4. Otherwise choose:
+
 | Goal | Paste, starter first |
 |---|---|
-| Learn | `prompts/learn-lesson.md` + lesson; optional `prompts/glossary-builder.md`, `prompts/retrieval-quiz.md` |
-| Practice | `prompts/practice.md` + core, lesson/examples; optional `prompts/worked-example-fading.md` |
-| Correct | `prompts/correct-attempt.md` + attempt and official correction |
-| No correction | `prompts/solve-in-teacher-style.md` + `prompts/second-opinion.md` |
-| Math verify | `prompts/verify-math.md` + numbered work |
-| Economics drills | `prompts/economics-drills.md` + lesson/case |
-| Review | `prompts/spaced-review.md` or `prompts/weekly-review.md` + state/logs |
-| Exam | `prompts/exam-mode.md` + paper; correction after attempt |
-| Wrap up | `prompts/session-wrapup.md`; paste outputs into progress |
+| Learn | starter, learn-lesson, lesson; optional glossary-builder or retrieval-quiz |
+| Practice | starter, practice, core, lesson/examples |
+| Correct | starter, correct-attempt, attempt and official correction |
+| No correction | starter, solve-in-teacher-style, second-opinion |
+| Record teacher answer | starter, teacher-answer, Q row, affected rows, verbatim answer |
+| Math check | starter, verify-math, numbered work |
+| Economics drills | starter, economics-drills, lesson/case |
+| Review | starter, spaced-review or weekly-review, state/log rows |
+| Exam | starter, exam-mode, paper; correction after attempt |
+| Wrap up | starter and session-wrapup; paste output into progress |
 
-Guides: `docs/schemas.md`, `docs/calibration-loop.md`, `docs/smoke-test.md`, `docs/day-1-checklist.md`, `docs/failure-modes.md`, `docs/context-budget.md`, `docs/custom-instructions.md`.
+Guides: `docs/schemas.md`, `docs/calibration-loop.md`, `docs/day-1-checklist.md`, `docs/smoke-test.md`, `docs/smoke-results.md`, `docs/embedding-matrix.md`.

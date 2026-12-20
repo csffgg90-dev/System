@@ -1,3 +1,3 @@
 # Date fixtures
 
-These test only kit logic. They contain no curriculum content or teacher conventions.
+These contain kit logic only, no curriculum or teacher conventions.

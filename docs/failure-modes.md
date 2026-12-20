@@ -1,11 +1,11 @@
 # Troubleshooting
 
-| Symptom | Likely cause | Fix |
+| Symptom | Cause | Fix |
 |---|---|---|
-| AI ignores my method | Core/examples missing or too long | Re-paste core and closest examples; ask it to cite them |
-| AI invents a rule | Source boundary unclear | Stop; require source label or `TO CONFIRM WITH MY TEACHER` |
-| Answer right, style wrong | Presentation evidence absent | Compare with correction; add one confirmed example/rule |
-| AI refuses everything | Prompt says only sources but none supplied | Add the named lesson/example file |
-| Context too long | Too many chapters/examples | Trim unrelated content using context-budget guide |
-| AI forgets rules mid-session | Context drift | Re-paste `prompts/session-starter.md` |
-| Math result wrong | Calculation or unsupported step | Use second-opinion prompt and official correction |
+| AI ignores method | Examples absent | Paste closest example and active rules |
+| AI invents convention | Unsupported source | Mark TO CONFIRM WITH MY TEACHER |
+| Rule remains pending | Teacher has not answered | Use teacher-answer and paste verbatim answer |
+| State IDs skip | Partial logs | Use Next IDs from state |
+| AI forgets rules | Long chat | Handoff, then new chat with state |
+| Generated prompt differs | Body or block changed | Edit src/ and run tools/build.py |
+| Math seems wrong | Arithmetic/logic issue | Use second-opinion and official correction |

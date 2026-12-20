@@ -11,3 +11,5 @@ Default: aim for at most 6,000 words in a chat session, including your messages.
 | Exam revision | 4,000–8,000 |
 
 Trim in this order: unrelated chapters; duplicate examples; old log rows; long explanations in core; retain the task, relevant source lesson, closest examples, and official correction when correcting. Keep core under about 1,500 words.
+
+Prompts are generated. Edit src/ and run tools/build.py; never hand-edit prompts.

@@ -1,6 +1,15 @@
-# Solved Exercise
+# Solved exercise v3
+
 ID: [EX-01 or T-01]
 Chapter / Type / Source: [chapter] / [type] / [source]
-Statement: [paste]
-Teacher solution: [paste faithfully]
-EX-xx is one examples file; T-xx uses separate statement and correction files in tests/pool. Never both.
+
+## Statement
+Number questions Q1, Q2 as source numbers them; wording unchanged.
+
+## Teacher solution
+Number teacher lines/steps L1, L2, ...; wording unchanged.
+
+## Read-back check
+List every uncertain number, sign or symbol; ask me to confirm before use.
+
+EX uses one file; T statement and correction are separate files.
