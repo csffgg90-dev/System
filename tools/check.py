@@ -27,6 +27,10 @@ def fixture_result(date, streak, result):
 def main():
     with tempfile.TemporaryDirectory() as temp:
         subprocess.run([sys.executable, str(ROOT / "tools" / "build.py"), "--out", temp], check=True)
+        actual = {p.name for p in (ROOT / "prompts").glob("*.md")}
+        built_names = {p.name for p in (Path(temp) / "prompts").glob("*.md")}
+        if actual != built_names:
+            raise SystemExit("generated prompt set differs")
         for prompt in (ROOT / "prompts").glob("*.md"):
             built = Path(temp) / "prompts" / prompt.name
             if not built.exists() or built.read_text(encoding="utf-8") != prompt.read_text(encoding="utf-8"):
@@ -40,7 +44,7 @@ def main():
             raise SystemExit("obsolete state/status term: " + str(prompt))
     for md in ROOT.rglob("*.md"):
         text = md.read_text(encoding="utf-8")
-        for link in re.findall(r"`((?:docs|prompts|templates|progress|subjects|tests|src|tools)/[^\s`]+)`", text):
+        for link in re.findall(r"`((?:docs|prompts|templates|progress|subjects|tests|src|tools|.github)/[^\s`]+)`", text):
             if not (ROOT / link.rstrip(".,;:")).exists():
                 raise SystemExit("broken path " + str(md) + ": " + link)
         lines = text.splitlines()

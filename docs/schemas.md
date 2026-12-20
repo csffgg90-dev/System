@@ -3,7 +3,22 @@ Copy blocks into prompts byte-for-byte between their markers. Any change here re
 
 <!-- BEGIN SCHEMA v3 KERNEL -->
 Schema version: v3. TODAY comes only from an INPUTS line `TODAY: YYYY-MM-DD` that I type. Never guess or infer it. If absent, ask for it in the first reply and STOP.
-Dates are ISO YYYY-MM-DD. "+N days" means calendar days. Month lengths: Jan 31, Feb 28 or 29, Mar 31, Apr 30, May 31, Jun 30, Jul 31, Aug 31, Sep 30, Oct 31, Nov 30, Dec 31. Leap year: divisible by 4, except centuries not divisible by 400. Compute date+N by listing rolled months, e.g. `2028-02-27 + 3 = 2028-03-01 (Feb has 29: 28,29, then Mar 1)`.
+Dates are ISO YYYY-MM-DD. "+N days" means calendar days. Month lengths:
+| Month | Days |
+|---|---:|
+| Jan | 31 |
+| Feb | 28 or 29 |
+| Mar | 31 |
+| Apr | 30 |
+| May | 31 |
+| Jun | 30 |
+| Jul | 31 |
+| Aug | 31 |
+| Sep | 30 |
+| Oct | 31 |
+| Nov | 30 |
+| Dec | 31 |
+Leap year: divisible by 4, except centuries not divisible by 400. Compute date+N by listing rolled months, e.g. `2028-02-27 + 3 = 2028-03-01 (Feb has 29: 28,29, then Mar 1)`.
 IDs: mistakes M-001 math, E-001 economics, A-001 accounting; teacher questions Q-001 global. Take next from STATE BLOCK Next IDs only, never partial logs. After creating IDs, output updated Next IDs. No state: ask; never silently start 001.
 Pack IDs: EX-01 example, T-01 test, R-01 rule, G-01 glossary; counters in pasted subject README. Outside folder, prefix subject (math/EX-03).
 TEACHER QUESTION ROW: Q-nnn | Date | Subject | About (R-xx, M-xxx or lesson ref) | Question | Answer | Answered
