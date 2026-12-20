@@ -1,0 +1,1 @@
+Transcribe the supplied lesson photos into clean Markdown. Preserve wording, numbering, formulas, symbols, and order exactly. Do not correct, explain, complete, or infer missing content. Mark unreadable parts `[UNREADABLE]`. Output only the transcription. Photos: [attach]
