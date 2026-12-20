@@ -1,30 +1,32 @@
 # Bac1 Study Kit
 
-Context engineering workspace for 1ère Bac. This kit does not train or fine-tune AI. Use free-plan tools and check current limits; methods come only from your lessons and teacher examples.
+Free-plan, plain-Markdown context engineering for 1ère Bac; no model training or fine-tuning. Use only your lessons and teacher-checked examples. Unknown conventions: `TO CONFIRM WITH MY TEACHER`.
 
 ## Profile
 - Track:
 - Subjects:
-- Explanation language (French / Darija / mix):
+- Explanation language:
 
 ## Every session
-Paste the current `progress/state.md` STATE BLOCK first, then paste `prompts/session-starter.md` and select a mode.
+Paste the current `progress/state.md` block, then `prompts/session-starter.md` and choose a mode.
 
 ## I want to…
 
-| Goal | Load in this order |
+| Goal | Load in order |
 |---|---|
-| Set up for the first time | `docs/custom-instructions.md` → subject `README.md` → add lesson and 3–5 teacher examples using `prompts/ingest-lesson.md` and `templates/solved-exercise.md` → `prompts/extract-method.md` → fill subject `core.md` |
-| Learn a lesson | `prompts/session-starter.md` (MODE LEARN) → `prompts/learn-lesson.md` → lesson/chapter pack → optionally `prompts/retrieval-quiz.md` |
-| Practice | session starter (PRACTICE) → subject `core.md` → relevant lesson and up to 3 examples → `prompts/practice.md`; optionally `prompts/worked-example-fading.md` |
-| Correct my work | session starter (CORRECT) → `prompts/correct-attempt.md` → attempt → official correction → relevant lesson/method; math: `prompts/verify-math.md` |
-| Review this week | session starter (REVIEW) → last 7 days of logs → `prompts/weekly-review.md`; for category focus use `prompts/mistakes-by-category.md`; due reviews: `docs/spaced-review.md` |
-| Exam week | session starter (EXAM) → `docs/exam-revision.md` → timed paper; after attempt reveal official correction. For mixed chapters also load `prompts/mixed-practice.md` |
-| Calibrate a new subject/chapter | `docs/calibration-loop.md` → subject core, lesson, 3 teacher examples, then 3 held-out tests with corrections kept private until attempt |
+| Brand new here | `docs/day-1-checklist.md` |
+| Set up a subject | `subjects/<subject>/README.md` → `prompts/ingest-lesson.md` → `prompts/ingest-solved-exercise.md` → `prompts/extract-method.md` → teacher checklist → `core.md` |
+| Learn a lesson | `prompts/session-starter.md` LEARN → `prompts/learn-lesson.md` → lesson → optional `prompts/glossary-builder.md` or `prompts/retrieval-quiz.md` |
+| Practice | starter PRACTICE → subject core → lesson and examples → `prompts/practice.md`; optional `prompts/worked-example-fading.md` |
+| Correct my attempt | starter CORRECT → `prompts/correct-attempt.md` → attempt and official correction; math: `prompts/verify-math.md` |
+| Solve an exercise that has no correction | `prompts/solve-in-teacher-style.md` + `prompts/second-opinion.md` |
+| Economics drills | `prompts/economics-drills.md` + lesson and supplied case |
+| Weekly review | `prompts/weekly-review.md` + last 7 days of logs/state; `docs/spaced-review.md` for due items |
+| Exam revision | `docs/exam-revision.md` + timed paper; `prompts/mixed-practice.md` for mixed chapters |
+| Calibrate a new subject | `docs/calibration-loop.md` + pool of 6 corrected tests; `subjects/<subject>/tests/results.md` |
+| Wrap up | `prompts/session-wrapup.md`; paste returned rows into progress files yourself |
 
-At session end, use `prompts/session-wrapup.md`; paste its output rows into progress files yourself. Never ask AI to write directly to files. Unknown conventions: `TO CONFIRM WITH MY TEACHER`.
+## Reference guides
+`docs/schemas.md` (canonical schema v1) · `docs/smoke-test.md` · `docs/failure-modes.md` · `docs/context-budget.md` · `docs/custom-instructions.md` · `docs/TRAINING.md` (calibration pointer).
 
-Canonical schemas: `docs/schemas.md`. Kit self-check: `docs/smoke-test.md`.
-
-## Subjects
-`math`, `economics`, and `management_accounting` (optional; delete only if not in your track). Each subject has a core pack and evidence-based method template. Keep cores under about 1,500 words.
+Subject folders contain `lessons/`, `examples/` (EX-xx), `exams/`, and `tests/pool/` (T-xx held out). An exercise belongs in examples OR pool, never both. `management_accounting` is OPTIONAL - delete if not in my track. Check current free-plan limits; they change.
