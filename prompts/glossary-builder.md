@@ -1,0 +1,1 @@
+Build a bilingual term list using only the lesson text below. Include only terms/languages actually present; do not add translations from outside knowledge. Columns: term as written | language | supplied equivalent/definition | source location. If no equivalent is supplied, write `not given in source`. Lesson: [paste]
