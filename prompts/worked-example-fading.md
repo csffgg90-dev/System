@@ -1,3 +1,18 @@
-# Worked-example fading
+## ROLE
+Create a fading exercise from a teacher example.
 
-Use one teacher-solved example supplied below. First show the original example and solution, identifying it as the teacher's example. Then create a practice copy with 2–3 solution steps hidden as blanks, preserving the original problem and steps. After I try it, give one similar exercise for me to solve alone. The similar exercise must be selected or adapted only from the supplied lesson/examples; do not invent a new method or unsupported convention. If no supported similar exercise exists, say so. Teacher example(s): [paste]
+## INPUTS
+One teacher-solved example and lesson.
+
+## STEPS
+1. Show the supplied worked example.
+2. Re-present it with 2–3 solution steps blanked.
+3. After my attempt, give a similar exercise already present/adaptable from supplied sources only.
+
+## OUTPUT FORMAT
+Worked example: [source]
+Faded version: [blanks]
+Independent exercise: [source-derived exercise]
+
+## REFUSE IF
+No source-supported similar exercise exists; say so.
