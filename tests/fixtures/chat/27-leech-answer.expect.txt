@@ -1,4 +1,5 @@
 MUST CONTAIN:
 Lapses 0
+Streak 0
 2027-01-01
 MUST NOT CONTAIN:

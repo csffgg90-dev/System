@@ -1,4 +1,5 @@
 MUST CONTAIN:
 MASTERED
 active
+Streak 0
 MUST NOT CONTAIN:

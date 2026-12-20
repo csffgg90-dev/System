@@ -50,8 +50,10 @@ def check_dates():
         ok(a==b,"fixture "+row["scenario"])
         if a[3] is not None: ok(a[3].isoformat()==row["expected_next"],"expected date "+row["scenario"])
         if row["result"]=="correct" and int(row["streak_before"])+1<4:
-            gap={1:3,2:7,3:14}[int(row["streak_before"])+1]
-            ok(plus(row["today"],gap).isoformat()==row["expected_next"],"independent interval "+row["scenario"])
+            new_streak=int(row["streak_before"])+1
+            gap=3 if new_streak==1 else 7 if new_streak==2 else 14
+            independent=dt.date.fromisoformat(row["today"])+dt.timedelta(days=gap)
+            ok(independent.isoformat()==row["expected_next"],"independent interval "+row["scenario"])
 def check_generated():
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run([sys.executable,str(ROOT/"tools/build.py"),"--out",tmp],check=True)
@@ -83,6 +85,11 @@ def check_chat():
     ok(len(paste)==33 and len(exp)==33,"33 fixture pairs")
     for p in paste+exp:
         text=p.read_text(encoding="utf-8")
+        if p.name.endswith(".expect.txt"):
+            parts=text.split("MUST CONTAIN:\\n",1)[1].split("MUST NOT CONTAIN:\\n",1)
+            required=[x for x in parts[0].splitlines() if x.strip()]
+            forbidden=[x for x in parts[1].splitlines() if x.strip()]
+            ok(2<=len(required)<=6 and len(forbidden)<=3,"expectation key count "+p.name)
         if not p.name.endswith(".expect.txt"):
             ok("[" not in text,"placeholder "+p.name)
             lines=text.splitlines()
