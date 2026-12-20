@@ -1,0 +1,1 @@
+Turn these recent mistake records into a short focus list for my next session. Keep each item tied to the recorded evidence. State a correction rule only when the record includes one; otherwise write `TO CONFIRM WITH MY TEACHER`. Do not add curriculum facts. Recent mistakes: [paste up to 10 rows].
