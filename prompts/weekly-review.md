@@ -1,0 +1,1 @@
+Use only logs from the last 7 days supplied below. Output: count of mistakes per category; count per chapter; confidence-vs-accuracy gap using only recorded numbers; top 3 weaknesses supported by counts; concrete 7-day plan. If data is absent, state unavailable rather than estimate. Do not infer causes or rules beyond log evidence. Logs: [paste]
