@@ -1,1 +1,0 @@
-Explain only the lesson sources below. First give a simple explanation in [French/Darija/mix], then restate definitions and formulas as written. Do not add facts. Mark unreadable or unsupported content. Sources: [paste chapter pack or lesson].
