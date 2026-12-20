@@ -16,6 +16,7 @@ MODE: LEARN | PRACTICE | CORRECT | REVIEW | EXAM; task and sources.
 9. If sources conflict, label [CONFLICT], quote both briefly, ask teacher; never choose silently.
 
 ## OUTPUT FORMAT
+Schema version: v1
 State block:
 Date: [date]
 Subject focus: [subject]
