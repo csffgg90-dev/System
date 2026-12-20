@@ -1,10 +1,20 @@
-# Day 1 (≤60 min; no teacher needed)
-| Step | Minutes | Done when |
-| Profile | 3 | Fields filled |
-| Ingest lesson | 12 | Read-back checked |
-| Ingest 3–5 examples | 20 | Statement/solution distinct |
-| Extract method | 15 | Candidate rules cite EX IDs |
-| Write teacher checklist | 10 | Questions cover unconfirmed rules |
+# Day 1 (≤60 minutes; no teacher needed)
 
-# Day 2+ (after teacher)
-Fill core; gather at least 3 active corrected tests to start, target 6; if fewer, NOT READY. Run smoke test, first calibration test, then wrap up and update state.
+| Step | Min | Paste these | Done when |
+|---|---:|---|---|
+| Profile | 3 | README profile section | Fields filled |
+| Ingest lesson | 12 | Lesson images + ingest prompt | No unresolved [UNREADABLE] item |
+| Ingest 3 examples | 20 | Three teacher examples + ingest prompt | Each has separate statement/solution |
+| Extract method | 15 | Three EX examples + extract prompt | Candidate rules cite EX IDs |
+| Teacher checklist | 10 | Extracted questions | Every unconfirmed rule has a question |
+
+## Day 2+ (after teacher)
+
+| Step | Min | Paste these | Done when |
+|---|---:|---|---|
+| Apply answers | — | Teacher answers + question log | Answer column filled |
+| Fill core | — | Confirmed rules | Active rules marked TEACHER-OK or confirmed |
+| Build pool | — | Corrected exercises | ≥3 active to start, target 6; otherwise NOT READY |
+| Smoke test | — | Starter, state, core | All cases pass or issue noted |
+| First calibration | — | Calibration prompt + T statement, then new chat with correction | Result row recorded |
+| Wrap up | — | Session notes | State/log rows pasted |
