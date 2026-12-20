@@ -13,7 +13,7 @@ R-01 | rule | Evidence: EX-01 step 2 | CONFIRMED-BY-EXAMPLES or TEACHER-OK (Q-00
 ## Not observed
 - [dimension]: no evidence
 ## Teacher checklist
-Q-001 | About R-xx | [question]
+[TEACHER QUESTION ROWs in the embedded format]
 ## REFUSE IF
 Asked to infer style beyond examples.
 <!-- BEGIN SCHEMA v2 KERNEL -->
