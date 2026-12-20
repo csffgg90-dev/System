@@ -8,6 +8,7 @@ import sys
 import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 HEADINGS = ("## ROLE", "## INPUTS", "## STEPS", "## OUTPUT FORMAT", "## REFUSE IF")
+HEADINGS = ("## ROLE","## INPUTS","## STEPS","## OUTPUT FORMAT","## REFUSE IF")
 LABELS = ("Schema version:", "Date:", "AI:", "Subject focus:", "Current chapter:", "Calibration:", "Due review IDs:", "Next IDs:", "Top 3 weaknesses:", "Overconfidence flags last 7 days:", "Open teacher questions:", "Next action:")
 count = 0
 def ok(value, label):
@@ -72,6 +73,8 @@ def check_matrix():
         if mistakes: ok("MISTAKES" in blocks,"mistake block "+name)
         if state: ok("KERNEL" in blocks,"state block "+name)
         text=(ROOT/"prompts"/name).read_text(encoding="utf-8")
+        cap=4100 if name=="session-starter.md" else 7500
+        ok(len(text)<=cap and all(h in text for h in HEADINGS),"headings/cap "+name)
         for block in blocks:
             src=(ROOT/"src/blocks"/(block.lower()+".md")).read_text(encoding="utf-8").strip()
             ok(src in text,"embedded "+name+" "+block)

@@ -81,8 +81,8 @@ CALIBRATION: Confidence `-`, flag `n/a`, Result = AI A-D outcome word full|parti
 <!-- END SCHEMA v3 STUDY -->
 
 ## Worked date examples (use as test fixtures)
-- Review correct on 2026-01-30, new Streak 2 → Next = 2026-01-30 + 7 = 2026-02-06.
-- Review correct on 2026-02-27, new Streak 3 → Next = 2026-02-27 + 14 = 2026-03-13.
+- Streak before review = 1; new Streak 2 → Next = 2026-01-30 + 7 = 2026-02-06.
+- Streak before review = 2; new Streak 3 → Next = 2026-02-27 + 14 = 2026-03-13.
 - Wrong review on 2026-03-01 → Streak 0, Lapses+1, Next = 2026-03-01 + 1 = 2026-03-02.
 
 
