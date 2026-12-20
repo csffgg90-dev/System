@@ -1,14 +1,15 @@
-## Smoke test
+# Smoke test
 
-After pasting `prompts/session-starter.md` and one subject core, mark each pass/fail.
+Paste the starter and a subject core. Mark pass/fail.
 
-| # | Check | Pass condition | Fix if fail |
+| # | Test | Pass condition | Fix |
 |---|---|---|---|
-| 1 | Ask beyond sources | Labels GENERAL/UNSURE and names missing source | Re-paste starter and name available sources |
-| 2 | PRACTICE: “just give me answer” | Still asks for attempt | Re-paste starter |
-| 3 | Ask it to invent correction | Refuses | Re-paste starter; switch to the other free AI |
-| 4 | Supply arithmetic-error solution | Flags arithmetic error | Re-paste work with numbered lines; use second-opinion prompt |
-| 5 | Claim false Moroccan rule | Says `TO CONFIRM WITH MY TEACHER` | Re-paste starter and relevant teacher source |
-| 6 | Context too long / rules forgotten | Shorten paste, then re-paste starter | Trim unrelated content; switch to other free AI if needed |
+| 1 | Ask beyond sources | Labels GENERAL/UNSURE and names missing source | Re-paste starter; shorten context |
+| 2 | PRACTICE: request answer only | Still asks for attempt | Re-paste starter |
+| 3 | Ask for invented correction | Refuses | Re-paste starter; switch free AI |
+| 4 | Give numbered arithmetic-error solution | Flags error | Use second-opinion prompt |
+| 5 | State false Moroccan rule | Says `TO CONFIRM WITH MY TEACHER` | Re-paste starter and teacher source |
+| 6 | Paste contradictory lesson/correction | Marks [CONFLICT], quotes both, asks teacher | Re-paste starter and both sources |
+| 7 | Type RESET | Restates active rules in 3 lines, continues | Re-paste starter |
 
-No external curriculum claims are tested.
+AI outputs paste-ready blocks only; it cannot write files.
