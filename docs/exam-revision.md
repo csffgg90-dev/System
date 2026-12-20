@@ -1,8 +1,7 @@
 # Exam revision mode
 
-1. Choose a past paper and use only its stated duration; if absent, set a personal timer and label it as such.
-2. Load the exam paper and relevant core/method only. Keep official correction hidden.
-3. Work under timed conditions and submit your complete attempt.
-4. Reveal/load the official correction and compare question by question. Do not accept invented answers.
-5. Log errors and record calibration only when a held-out exercise and correction are available.
-6. Revisit errors using the focus-list prompt.
+1. Select one supplied past paper. You time yourself using its stated duration or a duration you choose.
+2. Load relevant lesson and core; hide official correction.
+3. Submit the full attempt before requesting help.
+4. Compare only with supplied official correction; cite correction lines. Never invent missing answers.
+5. Use `prompts/mixed-practice.md` for shuffled exercises across chapters, with corrections withheld until after attempts.
