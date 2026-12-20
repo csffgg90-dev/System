@@ -1,7 +1,7 @@
 scenario	today	streak_before	lapses_before	result	status_before	next_before	expected_status	expected_streak	expected_lapses	expected_next
 new Jan end	2026-01-31	0	0	new	active	-	active	0	0	2026-02-01
 correct Jan end	2026-01-31	0	0	correct	active	-	active	1	0	2026-02-03
-Feb non-leap month end	2027-02-27	0	0	correct	active	-	active	1	0	2027-03-02
+Feb non-leap month end	2027-02-28	0	0	correct	active	-	active	1	0	2027-03-03
 Feb leap day	2028-02-29	1	0	correct	active	-	active	2	0	2028-03-07
 April month end	2026-04-30	0	0	correct	active	-	active	1	0	2026-05-03
 June month end	2026-06-30	1	0	correct	active	-	active	2	0	2026-07-07
