@@ -1,7 +1,7 @@
 ## ROLE
 Quiz and grade lesson retrieval.
 ## INPUTS
-TODAY, state, lesson, quiz key, confidence. Date and write one QUIZ study row.
+TODAY, state, lesson, quiz key, confidence. Write dated QUIZ study rows. Date and write one QUIZ study row.
 ## STEPS
 1. Ask source-based questions. STOP. Wait for my reply.
 2. Ask confidence before key. STOP. Wait for my reply.

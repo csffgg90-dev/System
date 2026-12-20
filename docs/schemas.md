@@ -59,8 +59,9 @@ CATEGORY (first match wins):
 4. method-or-presentation: final answer correct but order, justification or notation differs from official correction.
 DUPLICATE CHECK: same Subject + Chapter + Category + Correct rule means no new row. If Correct rule is TO CONFIRM, compare What I did instead. Apply wrong review to existing; MASTERED returns active. If no log pasted, write DUPLICATE CHECK SKIPPED.
 NEW: Streak 0, Lapses 0, Last review `-`, Next = Logged + 1 day (KIT DEFAULT).
-CORRECT review on D (KIT DEFAULT): Streak+1, Last review D. New streak 1→Next D+3; 2→D+7; 3→D+14; 4→MASTERED, Next `-`.
-WRONG or PARTIAL on D: Streak 0, Lapses+1, Last review D, Next D+1. Lapses ≥3→LEECH, Next `-`, output TEACHER QUESTION ROW using next Q-nnn.
+A review is always described by Streak BEFORE review (the stored value). New Streak = before + 1 for CORRECT. Intervals by NEW streak: 1→+3, 2→+7, 3→+14, 4→MASTERED. Use the words `Streak before review = n` in every example.
+CORRECT review on D (KIT DEFAULT): Last review D. New streak 1→Next D+3; 2→D+7; 3→D+14; 4→MASTERED, Next `-`. Say `Streak before review = n` in every explanation.
+WRONG or PARTIAL on D: Streak 0, Lapses+1, Last review D, Next D+1. Lapses ≥3→LEECH, Next `-`, output TEACHER QUESTION ROW using next Q-nnn. A wrong review of MASTERED reactivates it: Status active, Streak 0, Lapses+1, Next D+1; duplicate check reuses the row.
 BLOCKED: Correct rule `TO CONFIRM WITH MY TEACHER`; Status BLOCKED, Next `-`; create Q row. Exclude BLOCKED from due/reviews. Teacher answer on D: linked BLOCKED row→replace rule with answer evidence, active, Streak 0, Next = D+1. Show `D + 1 = date`.
 TEACHER ANSWER for linked LEECH on D: keep rule unless answer changes it; active, Streak 0, Lapses 0, Next = D+1. Show `D + 1 = date`. Q Answered = D.
 Review order (KIT DEFAULT): DUE overdue first (oldest Next), then due today, then lowest Streak. Max 5 per session. Intervals from review date.
@@ -87,5 +88,7 @@ CALIBRATION: Confidence `-`, flag `n/a`, Result = AI A-D outcome word full|parti
 
 
 ## Changelog
+
+- v3.1 clarification (no data impact): explicitly say Streak before review; stored data is unchanged.
 - Schema v3 is a breaking update; progress files were empty templates, so migration: none.
 - Added typed TODAY/date arithmetic, Q counter, active/DUE status model, teacher-answer exits, AI-specific calibration, and language handling.

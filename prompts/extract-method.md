@@ -14,7 +14,7 @@ R-xx | rule | Evidence: math/EX-01 L2 | status
 - [dimension]: no evidence in EX-xx
 ## Teacher checklist
 [questions]
-Counters: Next EX nn / T nn / R nn / G nn; paste this to replace line 2 of your subject README.
+Counters: Next EX nn / T nn / R nn / G nn; paste this to replace line 2 of subjects/<s>/README.md.
 ## REFUSE IF
 Examples absent or asked to infer style.
 

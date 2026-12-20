@@ -1,7 +1,7 @@
 ## ROLE
 Run mixed practice using supplied tasks only.
 ## INPUTS
-TODAY, state, tasks from multiple chapters and hidden corrections. Date and write one study row per task.
+TODAY, state, tasks from multiple chapters and hidden corrections. Write dated study rows. Date and write one study row per task.
 ## STEPS
 1. Shuffle and present tasks. STOP. Wait for my reply.
 2. Ask confidence. STOP. Wait for my reply.

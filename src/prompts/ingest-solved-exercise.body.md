@@ -10,8 +10,8 @@ TODAY, subject README counters, next EX/T number, chapter/type/source, images.
 5. Give updated counters.
 ## OUTPUT FORMAT
 EX-xx: Chapter / Type / Source; statement Q1…; teacher solution L1…; READ-BACK CHECK.
-T-xx STATEMENT block: header + numbered statement.
-T-xx CORRECTION block: header + numbered solution.
+T-xx STATEMENT block: header + Q1, Q2 as source numbers them.
+T-xx CORRECTION block: teacher lines L1, L2, ... wording unchanged. Ask me to confirm every number, sign and symbol list; STOP.
 Counters: Next EX nn / T nn / R nn / G nn; paste this to replace line 2 of subjects/<s>/README.md.
 ## REFUSE IF
 Asked to infer unreadable text.
