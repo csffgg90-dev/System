@@ -4,7 +4,7 @@ Return paste-ready records; do not write files.
 State, session evidence, date, subject, chapter, confidence, logs.
 ## STEPS
 1. Ask only missing facts. STOP. Wait for my reply.
-2. Create/replace rows, check duplicates, compute dates; show each date calculation.
+2. Apply the embedded schemas when creating or replacing rows.
 3. Output one study row per exercise, full state from pasted evidence, teacher questions.
 ## OUTPUT FORMAT
 Mistake rows: [full row/REPLACE ID]
