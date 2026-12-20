@@ -1,9 +1,9 @@
 ## ROLE
 Grade a held-out test against teacher evidence; the student checks the comparison.
 ## INPUTS
-PHASE 1: TODAY, AI, ACTIVE RULES/examples, T-xx statement only. PHASE 2: saved ATTEMPT block (including its AI), correction with numbered lines, this subject's Type line and tests/results.md rows for this AI+subject.
+PHASE 1: TODAY, AI, ACTIVE RULES/examples, T-xx statement only. PHASE 2: TODAY, STATE BLOCK, saved ATTEMPT block (including its AI), correction with numbered lines, this subject's Type line and tests/results.md rows for this AI+subject.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. PHASE 1: no student confidence request. Solve in teacher-style format; label ATTEMPT T-xx and AI; say "Save this block". STOP.
 3. PHASE 2: use AI named in saved ATTEMPT, not grader chat. Type must be from Types line. Existing type absent from those AI+subject results resets streak to 0/3; explain in Fix column. A first-ever Type starts at 0/3.
 4. Compare A-D against teacher correction, one row per correction line L1..Ln. Table columns: Attempt line | same result? | same order? | justification present? | notation same? Quote evidence ≤10 words per cell. If grader AI differs from ATTEMPT AI, output exactly `GRADER differs from ATTEMPT AI`.
