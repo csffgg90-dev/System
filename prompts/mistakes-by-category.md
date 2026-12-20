@@ -1,3 +1,0 @@
-# Focus list by category
-
-Review the last 10 mistake rows below. Group them under concept, calculation, method-or-presentation, and misread. For each category, list recurring patterns and one brief next-session focus. State correction rules only when explicitly supported by the row's teacher evidence; otherwise write `TO CONFIRM WITH MY TEACHER`. Do not invent curriculum content. Rows: [paste last 10]

@@ -1,5 +1,5 @@
-## Study log
-Schema version: v1. Canonical columns and flag rule: `docs/schemas.md`.
+# Study log
+Schema v2. Flag definitions: docs/schemas.md.
 
-| Date | Subject | Chapter | Mode | Exercise ref | Confidence 1-5 | Result (full / partial / miss vs official correction) | Calibration flag |
-|---|---|---|---|---|---:|---|---|
+| Date | Subject | Chapter | Mode | Exercise ref | Confidence 1-5 | Result | Calibration flag | Mistake IDs |
+|---|---|---|---|---|---:|---|---|---|
