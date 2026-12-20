@@ -1,0 +1,1 @@
+Using only these recent mistakes, group recurring errors into a short focus list for my next session. For each, include the correction rule only if recorded or supported by supplied lesson/example; otherwise mark `TO CONFIRM WITH MY TEACHER`. Mistakes: [paste recent rows].
