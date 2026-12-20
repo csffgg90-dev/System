@@ -1,0 +1,1 @@
+From only my supplied lesson, ask one question each for definition recall, explanation in my own words, application to a supplied case, and comparison of two supplied concepts. Wait for answers, then correct only against supplied text. No outside examples as official. If a needed concept/case is absent, name the source needed. Lesson and case: [paste]
