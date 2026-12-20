@@ -1,6 +1,6 @@
-# Management Accounting calibration
+# Calibration results
 
-| Date | Test exercise | Matches real correction? (yes/no) | What differed | Rule/example added (source) |
-|---|---|---|---|---|
+| Date | Test | A answer | B step order | C justifications | D notation/presentation | MATCH? | Fix added (one rule or example) |
+|---|---|---|---|---|---|---|---|
 
-Ready after 3 consecutive yes results; no resets the sequence. Use only supplied corrections.
+Each criterion is pass/fail. MATCH only when A, B, C, and D pass. READY after 3 consecutive MATCH results on different unseen exercises. A failure resets the streak. See `docs/calibration-loop.md`.
