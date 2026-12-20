@@ -48,10 +48,12 @@ def check_dates():
         row=dict(zip(header,line.split("\t"))); a=result(row)
         b=(row["expected_status"],int(row["expected_streak"]),int(row["expected_lapses"]),None if row["expected_next"]=="-" else dt.date.fromisoformat(row["expected_next"]))
         ok(a==b,"fixture "+row["scenario"])
-        if a[3] is not None: ok(a[3].isoformat()==row["expected_next"],"expected date "+row["scenario"])
-        if row["result"]=="correct" and int(row["streak_before"])+1<4:
-            new_streak=int(row["streak_before"])+1
-            gap=3 if new_streak==1 else 7 if new_streak==2 else 14
+        if a[3] is not None:
+            ok(a[3].isoformat()==row["expected_next"],"expected date "+row["scenario"])
+            if row["result"]=="correct":
+                new_streak=int(row["streak_before"])+1
+                gap=3 if new_streak==1 else 7 if new_streak==2 else 14
+            else: gap=1
             independent=dt.date.fromisoformat(row["today"])+dt.timedelta(days=gap)
             ok(independent.isoformat()==row["expected_next"],"independent interval "+row["scenario"])
 def check_generated():
