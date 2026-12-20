@@ -1,0 +1,3 @@
+# Math verification
+
+After every math solution, show an independent check: substitution into the original condition when applicable, or a different method supported by the supplied lesson. State exactly what is being checked and the result. If neither check can be justified from supplied sources, say `TO CONFIRM WITH MY TEACHER`. Flag any result that must be compared with the teacher's official correction. Do not claim verification succeeded when it did not. Problem, work, sources: [paste]
