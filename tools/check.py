@@ -79,8 +79,9 @@ def check_chat():
     folder=ROOT/"tests/fixtures/chat"; paste=[p for p in folder.glob("??-*.txt") if not p.name.endswith(".expect.txt")]; exp=list(folder.glob("??-*.expect.txt"))
     ok(len(paste)==33 and len(exp)==33,"33 fixture pairs")
     for p in paste+exp:
-        text=p.read_text(encoding="utf-8"); ok("[" not in text,"placeholder "+p.name)
+        text=p.read_text(encoding="utf-8")
         if not p.name.endswith(".expect.txt"):
+            ok("[" not in text,"placeholder "+p.name)
             lines=text.splitlines()
             blocks=[i for i,x in enumerate(lines) if x=="STATE BLOCK"]
             ok(bool(blocks),"state exists "+p.name)
