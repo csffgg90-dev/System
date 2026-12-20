@@ -1,1 +1,3 @@
-Store held-out exercises with official corrections here. Label T-01, T-02, etc. Never use pool items in core examples.
+tests/pool: source-only content.
+Use agreed filenames and provenance; do not invent material.
+For held-out tests, keep corrections separate and hidden until attempt.

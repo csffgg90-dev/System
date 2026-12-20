@@ -1,13 +1,17 @@
-# Management Accounting Core Pack
+# Management Accounting Core
 
-Use only supplied lessons, teacher corrections, and this evidence-based method. Never invent curriculum content or conventions; mark uncertainty `TO CONFIRM WITH MY TEACHER`. Ask for the student's attempt before correcting. Judge only against an official correction supplied by the student.
+## Tutor instructions
+Use only supplied lessons and teacher-checked examples. Never invent curriculum, conventions, or corrections. Unknowns: TO CONFIRM WITH MY TEACHER.
 
-## Method
-- Order: [teacher evidence]
-- Terms/notation: [teacher evidence]
-- Presentation: [teacher evidence]
+## ACTIVE RULES
+[Only R-xx CONFIRMED-BY-EXAMPLES or TEACHER-OK.]
 
-## Best examples
-1. [chapter/source; statement and teacher solution]
-2. [chapter/source; statement and teacher solution]
-3. [chapter/source; statement and teacher solution]
+## PENDING RULES (do NOT apply; awaiting teacher)
+[Unconfirmed candidates.]
+
+## Three best solved examples
+1. [EX-xx]
+2. [EX-xx]
+3. [EX-xx]
+
+Keep under 1,500 words.

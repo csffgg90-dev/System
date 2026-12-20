@@ -1,5 +1,3 @@
 # Math
-
-Folders: `lessons/` verified lesson text; `examples/` teacher-solved EX-xx items eligible for core; `exams/` past papers; `tests/pool/` held-out corrected T-xx items. An item is in examples OR pool, never both.
-
-Order: ingest lesson → ingest solved exercises → extract method → teacher-check → fill core.md → calibrate.
+Purpose: source-grounded study. Counters: Next EX 01 / T 01 / R 01 / Q 01 / G 01.
+Filenames: lessons/ch01-slug.md; examples/EX-01.md; tests/pool/T-01.md + T-01-correction.md. EX and T are exclusive.

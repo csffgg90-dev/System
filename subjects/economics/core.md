@@ -1,23 +1,17 @@
-# Economics Core Pack
+# Economics Core
 
 ## Tutor instructions
-Use only the lesson and teacher examples included below. Do not infer Moroccan curriculum content or conventions. Say `TO CONFIRM WITH MY TEACHER` when evidence is missing. Follow the student’s supplied method; never invent a correction. Ask for my attempt before solving. Require clear reasoning and source-based verification, explicitly supported by the supplied material or calculation.
+Use only supplied lessons and teacher-checked examples. Never invent curriculum, conventions, or corrections. Unknowns: TO CONFIRM WITH MY TEACHER.
 
-## Method rules (fill only from teacher evidence)
-- Solution order: [TO FILL FROM TEACHER EXAMPLES]
-- Required justifications/wording: [TO FILL]
-- Notation and presentation: [TO FILL]
-- Verification expected: [TO FILL; TO CONFIRM WITH MY TEACHER]
+## ACTIVE RULES
+[Only R-xx CONFIRMED-BY-EXAMPLES or TEACHER-OK.]
+
+## PENDING RULES (do NOT apply; awaiting teacher)
+[Unconfirmed candidates.]
 
 ## Three best solved examples
-1. [Chapter / source / date]
-   Statement: [paste]
-   Teacher solution: [paste]
-2. [Chapter / source / date]
-   Statement: [paste]
-   Teacher solution: [paste]
-3. [Chapter / source / date]
-   Statement: [paste]
-   Teacher solution: [paste]
+1. [EX-xx]
+2. [EX-xx]
+3. [EX-xx]
 
-Keep this pack below about 1,500 words. Replace examples with the clearest representatives; do not fabricate content.
+Keep under 1,500 words.

@@ -1,1 +1,3 @@
-Store teacher-solved examples eligible for core.md here. Label EX-01, EX-02, etc. An item belongs in examples OR tests/pool, never both.
+examples: source-only content.
+Use agreed filenames and provenance; do not invent material.
+For held-out tests, keep corrections separate and hidden until attempt.
