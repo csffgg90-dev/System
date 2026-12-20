@@ -41,9 +41,6 @@ Next action: [one action]
 If pasted state has another schema version, stop and say so.
 <!-- END SCHEMA v3 KERNEL -->
 
-<!-- BEGIN SCHEMA v3 KERNEL-LITE -->
-Schema version: v3. TODAY comes only from my typed INPUTS line; if absent, ask and STOP. Preserve source terms, notation and headings exactly; replies use LANGUAGE, Darija only for explanations. Never invent Moroccan conventions; unknown = TO CONFIRM WITH MY TEACHER.
-<!-- END SCHEMA v3 KERNEL-LITE -->
 
 <!-- BEGIN SCHEMA v3 MISTAKES -->
 MISTAKE ROW (13 fields, pipe-separated):

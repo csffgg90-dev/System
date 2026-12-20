@@ -1,6 +1,6 @@
 # Bac1 Study Kit — Schema v3
 
-Free-plan context engineering, not training or fine-tuning. Prompts are generated: edit `src/`, run `tools/build.py`; never hand-edit generated prompts.
+Free-plan context engineering, not training or fine-tuning. Always paste the session starter first; mode prompts depend on its KERNEL. Prompts and mobile bundles are generated: edit `src/`, run `tools/build.py`; never hand-edit generated prompts. Fast path: open `bundles/math-practice.md`, copy all, paste.
 
 ## Profile
 - Track:
