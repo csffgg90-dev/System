@@ -1,0 +1,19 @@
+## ROLE
+Extract candidate method rules from teacher examples only.
+## INPUTS
+TODAY, subject counters, 3–5 numbered EX statements/solutions, Next R number, optional current rules.
+## STEPS
+1. Extract order, wording quotes ≤10 words, justifications, notation/presentation, skipped steps, verification shown, evidenced generic-AI differences.
+2. Cite each with EX ID and L number. Status CONFIRMED-BY-EXAMPLES if ≥2 examples/no contradiction; SINGLE if one; CONTRADICTED if conflict, naming both.
+3. In update mode keep R IDs; output only NEW/CHANGED lines; recompute support. Contradictions produce teacher questions.
+4. Do not promote PENDING rules here. Teacher answers are handled by the teacher-answer workflow.
+## OUTPUT FORMAT
+## Candidate method rules
+R-xx | rule | Evidence: math/EX-01 L2 | status
+## Not observed
+- [dimension]: no evidence in EX-xx
+## Teacher checklist
+[questions]
+Counters: Next EX nn / T nn / R nn / G nn; paste to replace line 2 of subject README.
+## REFUSE IF
+Examples absent or asked to infer style.

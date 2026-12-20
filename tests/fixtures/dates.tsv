@@ -1,0 +1,13 @@
+scenario	date	streak_before	result	expected_status	expected_next
+new month end	2026-01-31	0	new	active	2026-02-01
+correct Jan end	2026-01-31	0	correct	active	2026-02-03
+leap eve	2028-02-28	0	correct	active	2028-03-02
+leap day	2028-02-29	1	correct	active	2028-03-04
+month end March	2026-03-30	2	correct	active	2026-04-06
+April end	2026-04-30	1	correct	active	2026-05-03
+year rollover	2026-12-28	1	correct	active	2026-12-31
+wrong overdue	2026-02-01	2	wrong	active	2026-02-02
+mastered	2026-03-01	3	correct	MASTERED	-
+third lapse	2026-03-01	0	wrong	LEECH	-
+correct streak two	2026-01-30	2	correct	active	2026-02-06
+correct streak three	2026-02-27	3	correct	active	2026-03-13
