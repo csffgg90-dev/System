@@ -1,0 +1,3 @@
+# Worked-example fading
+
+Use one teacher-solved example supplied below. First show the original example and solution, identifying it as the teacher's example. Then create a practice copy with 2–3 solution steps hidden as blanks, preserving the original problem and steps. After I try it, give one similar exercise for me to solve alone. The similar exercise must be selected or adapted only from the supplied lesson/examples; do not invent a new method or unsupported convention. If no supported similar exercise exists, say so. Teacher example(s): [paste]
