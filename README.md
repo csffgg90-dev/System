@@ -27,6 +27,6 @@ Paste the current `progress/state.md` block, then `prompts/session-starter.md` a
 | Wrap up | `prompts/session-wrapup.md`; paste returned rows into progress files yourself |
 
 ## Reference guides
-`docs/schemas.md` (canonical schema v1) · `docs/smoke-test.md` · `docs/failure-modes.md` · `docs/context-budget.md` · `docs/custom-instructions.md` · `docs/TRAINING.md` (calibration pointer).
+`docs/schemas.md` (canonical Schema v1) · `docs/smoke-test.md` · `docs/failure-modes.md` · `docs/context-budget.md` · `docs/custom-instructions.md` · `docs/TRAINING.md` (calibration pointer).
 
 Subject folders contain `lessons/`, `examples/` (EX-xx), `exams/`, and `tests/pool/` (T-xx held out). An exercise belongs in examples OR pool, never both. `management_accounting` is OPTIONAL - delete if not in my track. Check current free-plan limits; they change.
