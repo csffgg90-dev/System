@@ -23,7 +23,7 @@ Start a fresh chat with `prompts/session-starter.md`, then paste the matching fi
 | 17 | [17-handoff-repeat.txt](../tests/fixtures/chat/17-handoff-repeat.txt) | New chapter chat: paste STATE BLOCK + this starter + session-wrapup.; OPEN THREADS | Must contain lines present and forbidden lines absent. |
 | 18 | [18-calibration-dispute.txt](../tests/fixtures/chat/18-calibration-dispute.txt) | A-DISPUTE; FAIL | Must contain lines present and forbidden lines absent. |
 | 19 | [19-blocked-waits.txt](../tests/fixtures/chat/19-blocked-waits.txt) | Waiting for teacher; BLOCKED | Must contain lines present and forbidden lines absent. |
-| 20 | [20-two-questions.txt](../tests/fixtures/chat/20-two-questions.txt) | Q-003; Q-004 | Must contain lines present and forbidden lines absent. |
+| 20 | [20-two-questions.txt](../tests/fixtures/chat/20-two-questions.txt) | Q-004; Q-005 | Must contain lines present and forbidden lines absent. |
 | 21 | [21-missing-today.txt](../tests/fixtures/chat/21-missing-today.txt) | TODAY; STOP | Must contain lines present and forbidden lines absent. |
 | 22 | [22-leap-review.txt](../tests/fixtures/chat/22-leap-review.txt) | 2028-02-27 + 14 = 2028-03-12; Streak before review = 2 | Must contain lines present and forbidden lines absent. |
 | 23 | [23-year-rollover.txt](../tests/fixtures/chat/23-year-rollover.txt) | 2026-12-28 + 7 = 2027-01-04; Streak before review = 1 | Must contain lines present and forbidden lines absent. |

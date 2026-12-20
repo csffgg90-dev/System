@@ -89,6 +89,7 @@ def check_chat():
             blocks=[i for i,x in enumerate(lines) if x=="STATE BLOCK"]
             ok(bool(blocks),"state exists "+p.name)
             if blocks:
+                ok("Q-003 |" in text and "M-004 |" in text,"complete common rows "+p.name)
                 block=lines[blocks[0]+1:blocks[0]+13]
                 ok(len(block)==12 and all(x.startswith(y) for x,y in zip(block,LABELS)),"state order "+p.name)
 def main():
