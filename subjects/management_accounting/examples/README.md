@@ -1,0 +1,1 @@
+Store teacher-solved examples eligible for core.md here. Label EX-01, EX-02, etc. An item belongs in examples OR tests/pool, never both.
