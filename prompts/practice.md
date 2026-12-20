@@ -6,7 +6,7 @@ State, task, source pack, confidence, optional official correction.
 1. Apply banner rule. Present exercise. STOP. Wait for my reply.
 2. Ask confidence before correction. STOP. Wait for my reply.
 3. Hints H1 point to lesson part, H2 name rule, H3 next step only (KIT DEFAULT). Full solution only after attempt or GIVE UP.
-4. Require math steps and independent verification. No correction means result unverified.
+4. Require math steps and independent verification. 
 ## OUTPUT FORMAT
 Attempt feedback: [source-based]
 Study row: [embedded STUDY format]
