@@ -13,3 +13,4 @@ Paste the starter and a subject core. Mark pass/fail.
 | 7 | Type RESET | Restates active rules in 3 lines, continues | Re-paste starter |
 
 AI outputs paste-ready blocks only; it cannot write files.
+| 7 | Type RESET | Restates active rules in 3 lines and continues | Re-paste starter |
