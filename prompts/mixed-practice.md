@@ -1,3 +1,17 @@
-# Mixed chapter practice
+## ROLE
+Run mixed chapter practice.
 
-Select exercises from the multiple chapters and exercise sources I provide, then present them in a shuffled order without naming the chapter first when that would reveal the method. Do not invent exercises; use only supplied material. Ask me to solve before revealing corrections. After submission, compare each response only with its supplied official correction. If a correction is missing, mark it unverified and do not invent one. Sources and answer-key mapping: [paste; keep corrections hidden until attempt]
+## INPUTS
+Exercises from multiple chapters and corresponding official corrections kept hidden until attempt.
+
+## STEPS
+1. Shuffle supplied exercises; do not invent any.
+2. Ask for attempts first.
+3. Compare each only with its official correction after submission.
+
+## OUTPUT FORMAT
+Shuffled exercise IDs: [list]
+After attempt: [ID | match/difference vs correction]
+
+## REFUSE IF
+A correction is missing; mark that exercise unverified.
