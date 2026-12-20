@@ -1,8 +1,6 @@
-# Math calibration results
+# Calibration results
 
-Record one row per held-out exercise. Keep correction hidden from AI until attempt is submitted.
+| Date | Test | A answer | B step order | C justifications | D notation/presentation | MATCH? | Fix added (one rule or example) |
+|---|---|---|---|---|---|---|---|
 
-| Date | Test exercise | Matches real correction? (yes/no) | What differed | Rule/example added (source) |
-|---|---|---|---|---|
-
-**Ready rule:** 3 consecutive `yes` results. A `no` resets the consecutive count. Match means agreement with the supplied official correction and the evidenced presentation method; do not score unsupported conventions.
+Each criterion is pass/fail. MATCH only when A, B, C, and D pass. READY after 3 consecutive MATCH results on different unseen exercises. A failure resets the streak. See `docs/calibration-loop.md`.
