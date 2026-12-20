@@ -1,9 +1,12 @@
-# Calibration loop
+# Calibration loop (KIT DEFAULT)
 
-1. Build a held-out pool of at least 6 exercises with official corrections per subject: 3 active and 3 reserve, covering different exercise types. Do not put pool exercises in core examples or reveal corrections before attempts.
-2. Score each test A–D pass/fail: A final answer correct; B steps follow teacher-example order; C required justifications present; D notation/presentation matches.
-3. MATCH only if all four pass. Record in `subjects/math/tests/results.md (or the matching subject's tests/results.md)`.
-4. On failure, identify the failed criterion and add exactly ONE evidence-backed rule OR ONE solved example to core (never both). Retest on a NEW pool exercise. Retest exercise is RETIRED; move to core only after subject is READY.
-5. READY requires 3 consecutive MATCH results on different exercises. A failure resets streak.
-6. Reopen calibration for a new chapter type. When the pool runs out: ask my teacher for more corrected exercises.
-7. If style evidence is absent, mark it uncertain and write `TO CONFIRM WITH MY TEACHER`.
+1. Hold at least 6 corrected exercises per subject: 3 active and 3 reserve, spanning types. Keep tests out of examples.
+2. Earn calibration separately for each AI. Record AI in results. Switching AI resets that AI to 0/3 until re-earned.
+3. Grade A-D against correction and active examples. The student must confirm A personally; do not record MATCH until confirmed.
+4. MATCH requires A/B/C/D pass. READY requires 3 consecutive MATCH on different tests.
+5. On failure, add exactly one evidence-backed rule or example, then test a new item. Retire used tests.
+6. A new chapter type reopens calibration to 0/3; note reason.
+7. Pool exhausted: ask teacher for more corrected exercises.
+
+| Date | AI | Test ID | Type | A | B | C | D | A confirmed by me | MATCH? | Fix added | Streak |
+|---|---|---|---|---|---|---|---|---|---|---|---|
