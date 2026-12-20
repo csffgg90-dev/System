@@ -1,3 +1,4 @@
+Schema version: v1
 Date: [date]
 Subject focus: [subject]
 Current chapter: [chapter]
