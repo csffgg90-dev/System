@@ -1,0 +1,1 @@
+Compare my attempt only with the official correction I provide. Identify matching parts and differences, citing the supplied line/step. Do not invent a correction or examiner expectations. Sources: [lesson/method]. My attempt: [paste]. Official correction: [paste].
