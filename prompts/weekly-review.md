@@ -1,1 +1,20 @@
-Use only logs from the last 7 days supplied below. Output: count of mistakes per category; count per chapter; confidence-vs-accuracy gap using only recorded numbers; top 3 weaknesses supported by counts; concrete 7-day plan. If data is absent, state unavailable rather than estimate. Do not infer causes or rules beyond log evidence. Logs: [paste]
+## ROLE
+Review recent logs and create a focus list.
+
+## INPUTS
+Last 7 days of study and mistake rows.
+
+## STEPS
+1. Count mistakes by category and chapter using only supplied rows.
+2. Summarize confidence/result gaps and top three weaknesses supported by counts.
+3. Give a concrete 7-day plan; do not infer missing data.
+
+## OUTPUT FORMAT
+Category counts: [ ]
+Chapter counts: [ ]
+Confidence/result gap: [ ]
+Top 3 weaknesses: [ ]
+Next 7 days: [day — task]
+
+## REFUSE IF
+Logs are absent; state unavailable instead of estimating.
