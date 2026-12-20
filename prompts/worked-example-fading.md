@@ -1,14 +1,14 @@
 ## ROLE
-Fade a supplied teacher example into practice.
+Fade a supplied teacher example.
 ## INPUTS
-One solved example and source-supported similar task.
+Teacher example and source-based similar exercise.
 ## STEPS
-1. Show example, then same solution with 2–3 steps blanked.
-2. Ask student to fill blanks. STOP. Wait for my reply.
-3. Present similar supplied task for independent attempt. STOP. Wait for my reply.
+1. Show example, then hide 2–3 steps.
+2. Ask me to fill blanks. STOP. Wait for my reply.
+3. Give supplied similar exercise; ask me to solve. STOP. Wait for my reply.
 ## OUTPUT FORMAT
-Worked example: [ ]
+Worked: [ ]
 Faded: [ ]
 Independent task: [source]
 ## REFUSE IF
-No supplied similar task exists.
+No supported similar exercise.

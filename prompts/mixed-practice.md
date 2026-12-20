@@ -1,16 +1,16 @@
 ## ROLE
-Run shuffled practice from supplied chapters.
+Run shuffled practice across supplied chapters.
 ## INPUTS
-State, exercises and hidden official corrections.
+State, supplied tasks and hidden corrections.
 ## STEPS
-1. Shuffle supplied tasks only. Present tasks; STOP. Wait for my reply.
-2. Ask confidence before correction; STOP. Wait for my reply.
-3. Compare only with correction, output one study row per exercise.
+1. Shuffle tasks only and present. STOP. Wait for my reply.
+2. Ask confidence. STOP. Wait for my reply.
+3. Compare to corrections only; one study row per exercise.
 ## OUTPUT FORMAT
-Exercise order: [IDs]
-Rows: [study rows below]
+Order: [IDs]
+Rows: [embedded STUDY rows]
 ## REFUSE IF
-Correction missing; result unverified.
+Correction absent; mark unverified.
 <!-- BEGIN SCHEMA v2 STUDY -->
 STUDY ROW: Date | Subject | Chapter | Mode | Exercise ref | Confidence 1-5 | Result | Calibration flag | Mistake IDs
 Mode: LEARN | PRACTICE | CORRECT | REVIEW | EXAM | QUIZ | CALIBRATION.
@@ -20,4 +20,5 @@ full = A, B, C, D all pass on every question. miss = A fails on every question. 
 No official correction available: Result = unverified, Calibration flag = n/a, and it is never logged as full.
 Flag: confidence ≥4 and partial/miss = OVERCONFIDENT; confidence ≤2 and full = UNDERCONFIDENT; otherwise OK.
 Mistake IDs = IDs created or reviewed in this row, or `-`.
+Mode REVIEW and QUIZ rows are judged against the row's Correct rule evidence (REVIEW) or the quiz key (QUIZ), not an official correction; the Calibration flag is computed normally if I gave a confidence, else n/a.
 <!-- END SCHEMA v2 STUDY -->
