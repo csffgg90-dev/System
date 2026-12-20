@@ -1,0 +1,4 @@
+MUST CONTAIN:
+fonction
+Darija
+MUST NOT CONTAIN:

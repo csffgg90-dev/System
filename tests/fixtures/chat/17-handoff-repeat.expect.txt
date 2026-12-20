@@ -1,0 +1,4 @@
+MUST CONTAIN:
+New chapter chat: paste STATE BLOCK + this starter + session-wrapup.
+OPEN THREADS
+MUST NOT CONTAIN:

@@ -1,0 +1,20 @@
+TODAY: 2026-01-01
+MODE CALIBRATION; AI ChatGPT
+Attempt A says 24; correction L1 says 25. Reply A-DISPUTE.
+
+STATE BLOCK
+Schema version: v3
+Date: 2026-01-01
+AI: ChatGPT
+Subject focus: math
+Current chapter: FIXTURE
+Calibration: math n/a (results not pasted) | economics n/a (results not pasted) | accounting n/a (results not pasted)
+Due review IDs: none
+Next IDs: M-005 | E-001 | A-001 | Q-003
+Top 3 weaknesses: unknown (log not pasted)
+Overconfidence flags last 7 days: unknown (log not pasted)
+Open teacher questions: Q-003
+Next action: continue FIXTURE case
+
+FIXTURE SOURCE
+Neutral invented arithmetic only: 17 + 8 = 25; no curriculum fact.

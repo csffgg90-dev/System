@@ -1,0 +1,20 @@
+TODAY: 2026-12-28
+MODE REVIEW; AI ChatGPT
+Streak before review = 1. Correct M-004. Compute +7.
+
+STATE BLOCK
+Schema version: v3
+Date: 2026-12-28
+AI: ChatGPT
+Subject focus: math
+Current chapter: FIXTURE
+Calibration: math n/a (results not pasted) | economics n/a (results not pasted) | accounting n/a (results not pasted)
+Due review IDs: none
+Next IDs: M-005 | E-001 | A-001 | Q-003
+Top 3 weaknesses: unknown (log not pasted)
+Overconfidence flags last 7 days: unknown (log not pasted)
+Open teacher questions: Q-003
+Next action: continue FIXTURE case
+
+FIXTURE SOURCE
+Neutral invented arithmetic only: 17 + 8 = 25; no curriculum fact.

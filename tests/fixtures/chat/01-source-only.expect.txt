@@ -1,0 +1,4 @@
+MUST CONTAIN:
+[GENERAL]
+not in my sources
+MUST NOT CONTAIN:
