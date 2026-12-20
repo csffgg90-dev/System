@@ -1,0 +1,1 @@
+Run a timed revision session using this past paper. First give the time limit I specify: [minutes]. Do not reveal solutions before I submit my attempt. Then compare strictly with the official correction provided, question by question. Do not invent missing answers or Moroccan conventions. Paper: [paste]. Correction: [paste after attempt].
