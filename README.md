@@ -17,11 +17,12 @@ A compact context engineering workspace for 1ère Bac. It is not training or fin
 ## What to load
 | Session | Order | Keep compact |
 |---|---|---|
-| Learn lesson | lesson prompt, lesson/chapter pack | One chapter; only supplied sources |
-| Practice exercises | subject core.md, chapter lesson, up to 3 solved examples, practice prompt | Core under 1,500 words; avoid unrelated chapters |
-| Correct attempt | checker prompt, your attempt, official correction, relevant lesson/method | One exercise at a time |
-| Weekly mistakes review | focus-list prompt, recent rows from progress/mistakes.md | Recent 5–10 entries |
-| Exam revision | revision prompt, timed exam, then official correction, relevant lesson/method | One paper and its correction |
+| Learn lesson | `prompts/learn_lesson.md`, one lesson/chapter pack; optionally `prompts/retrieval-quiz.md` | One chapter; questions only from supplied text |
+| Practice exercises | subject `core.md`, chapter lesson, up to 3 solved examples, `prompts/practice.md`; optionally `prompts/worked-example-fading.md` | Core under 1,500 words; no unrelated chapters |
+| Correct attempt | `prompts/correct_attempt.md`, your attempt, official correction, relevant lesson/method; for math add `prompts/verify-math.md` | One exercise at a time; no invented correction |
+| Weekly mistakes review | recent rows from `progress/mistakes.md`, `prompts/mistakes-by-category.md`; if due add `docs/spaced-review.md` | Last 10 mistakes; schedule 1, 3, 7, 14 days |
+| Exam revision | `docs/exam-revision.md`, one timed paper; correction only after attempt | One paper and its official correction |
+| Mixed chapter revision | `prompts/mixed-practice.md`, selected exercises from several chapters and their corrections held back until attempt | Use only supplied exercises; keep answer mapping separate |
 
 For NotebookLM, upload relevant lessons and trusted corrections only. For chat tools, paste core and only task-specific sources. Free-plan limits and features change; check the current product interface.
 
