@@ -1,0 +1,1 @@
+Store verified lesson transcriptions here. Use `prompts/ingest-lesson.md` and confirm the read-back list.
