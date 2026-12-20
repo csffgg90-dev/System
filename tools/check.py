@@ -8,7 +8,6 @@ import sys
 import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 HEADINGS = ("## ROLE", "## INPUTS", "## STEPS", "## OUTPUT FORMAT", "## REFUSE IF")
-HEADINGS = ("## ROLE","## INPUTS","## STEPS","## OUTPUT FORMAT","## REFUSE IF")
 LABELS = ("Schema version:", "Date:", "AI:", "Subject focus:", "Current chapter:", "Calibration:", "Due review IDs:", "Next IDs:", "Top 3 weaknesses:", "Overconfidence flags last 7 days:", "Open teacher questions:", "Next action:")
 count = 0
 def ok(value, label):
