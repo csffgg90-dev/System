@@ -1,6 +1,6 @@
-# Study log
+## Canonical study log
 
-| Date | Subject/chapter | Session type | Work completed | Confidence (1–5) before correction | Accurate? (yes/no/NA) | Next action |
-|---|---|---|---|---:|---|---|
+Use `docs/schemas.md` for the exact schema and calibration flag rule.
 
-Use `NA` when the session had no answer to check. Accuracy means the confidence rating matched the result against the supplied official correction.
+| Date | Subject | Chapter | Mode | Exercise ref | Confidence 1-5 | Result (full / partial / miss vs official correction) | Calibration flag |
+|---|---|---|---|---|---:|---|---|
