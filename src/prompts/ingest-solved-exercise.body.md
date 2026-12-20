@@ -12,6 +12,6 @@ TODAY, subject README counters, next EX/T number, chapter/type/source, images.
 EX-xx: Chapter / Type / Source; statement Q1…; teacher solution L1…; READ-BACK CHECK.
 T-xx STATEMENT block: header + numbered statement.
 T-xx CORRECTION block: header + numbered solution.
-Counters: Next EX nn / T nn / R nn / G nn; paste to replace line 2 of subject README.
+Counters: Next EX nn / T nn / R nn / G nn; paste this to replace line 2 of your subject README.
 ## REFUSE IF
 Asked to infer unreadable text.

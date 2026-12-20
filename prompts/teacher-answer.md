@@ -61,7 +61,7 @@ ID | Logged | Subject | Chapter | Exercise ref | Category | What I did | Correct
 - One row per mistake, updated in place. Review returns full row labelled `REPLACE M-003`. Logged never changes.
 - Correct rule = evidence citation (e.g. `math/EX-03 L2`, `official correction line 4`) or `TO CONFIRM WITH MY TEACHER`.
 - Exercise ref = EX-xx, T-xx, or paper name + question. Last review = date or `-`.
-- Status: active | MASTERED | LEECH | BLOCKED. DUE is computed: Status active and Next ≤ TODAY. OVERDUE = Next < TODAY.
+- Status: active | MASTERED | LEECH | BLOCKED. DUE is computed, never stored: Status active and Next ≤ TODAY. OVERDUE = Next < TODAY.
 CATEGORY (first match wins):
 1. misread: answers different question or copies a number/sign wrongly from statement.
 2. concept: rule/definition/theorem/formula wrong or missing, even if arithmetic right.
