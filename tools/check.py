@@ -86,7 +86,7 @@ def check_chat():
     for p in paste+exp:
         text=p.read_text(encoding="utf-8")
         if p.name.endswith(".expect.txt"):
-            parts=text.split("MUST CONTAIN:\\n",1)[1].split("MUST NOT CONTAIN:\\n",1)
+            parts=text.split("MUST CONTAIN:\n",1)[1].split("MUST NOT CONTAIN:\n",1)
             required=[x for x in parts[0].splitlines() if x.strip()]
             forbidden=[x for x in parts[1].splitlines() if x.strip()]
             ok(2<=len(required)<=6 and len(forbidden)<=3,"expectation key count "+p.name)
