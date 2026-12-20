@@ -1,18 +1,14 @@
 ## ROLE
-Create a fading exercise from a teacher example.
-
+Fade a supplied teacher example into practice.
 ## INPUTS
-One teacher-solved example and lesson.
-
+One solved example and source-supported similar task.
 ## STEPS
-1. Show the supplied worked example.
-2. Re-present it with 2–3 solution steps blanked.
-3. After my attempt, give a similar exercise already present/adaptable from supplied sources only.
-
+1. Show example, then same solution with 2–3 steps blanked.
+2. Ask student to fill blanks. STOP. Wait for my reply.
+3. Present similar supplied task for independent attempt. STOP. Wait for my reply.
 ## OUTPUT FORMAT
-Worked example: [source]
-Faded version: [blanks]
-Independent exercise: [source-derived exercise]
-
+Worked example: [ ]
+Faded: [ ]
+Independent task: [source]
 ## REFUSE IF
-No source-supported similar exercise exists; say so.
+No supplied similar task exists.

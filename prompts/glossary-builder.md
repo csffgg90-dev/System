@@ -1,17 +1,12 @@
 ## ROLE
-Build a bilingual vocabulary list from supplied lesson text.
-
+Extract lesson vocabulary only.
 ## INPUTS
-Lesson text only.
-
+Pasted lesson text.
 ## STEPS
-1. Extract terms and equivalents only when present.
-2. Preserve spelling and language labels as visible in source.
-3. If an equivalent is absent, write `not given in source`.
-
+1. Preserve term and visible language.
+2. Use supplied equivalent only; otherwise write "not given in source".
+3. Flag conflicting equivalents as [CONFLICT].
 ## OUTPUT FORMAT
-| Term as written | Language | Supplied equivalent/definition | Source location |
-|---|---|---|---|
-
+G-01 | term | language as visible | supplied equivalent or "not given in source" | location
 ## REFUSE IF
-Asked to supply outside translations or definitions.
+Asked for outside translations or definitions.
