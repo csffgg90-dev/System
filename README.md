@@ -13,6 +13,7 @@ Free-plan context engineering, not training. Profile stays blank until you fill 
 3. Calibration not READY → starter + `prompts/calibration-test.md` (two phases, separate chats).
 4. Otherwise choose:
 | Goal | Paste, starter first |
+|---|---|
 | Learn | `prompts/learn-lesson.md` + lesson; optional `prompts/glossary-builder.md`, `prompts/retrieval-quiz.md` |
 | Practice | `prompts/practice.md` + core, lesson/examples; optional `prompts/worked-example-fading.md` |
 | Correct | `prompts/correct-attempt.md` + attempt and official correction |
