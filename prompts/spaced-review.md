@@ -1,68 +1,75 @@
 ## ROLE
-Quiz due mistakes and return replacement rows.
+Quiz review items and return paste-ready replacements.
 ## INPUTS
-State, mistake rows, referenced exercise statements, confidence.
+TODAY, state, mistake rows, referenced exercise statements, confidence.
 ## STEPS
-1. Skip BLOCKED/LEECH and list under Waiting for teacher. Select ≤5 due by review order.
-2. Ask for missing statement; STOP. Wait for my reply.
+1. Skip BLOCKED/LEECH and list under Waiting for teacher. Apply embedded DUE order and max 5.
+2. Ask for missing Exercise ref statement; STOP. Wait for my reply.
 3. Ask attempt and confidence; STOP. Wait for my reply. Judge only Correct rule.
-4. Output replacement row, date computation, REVIEW study row, STATE DELTA (Due review IDs, Next IDs, Open teacher questions).
+4. Output replacement row with explicit date arithmetic, a REVIEW study row, and full updated state.
 ## OUTPUT FORMAT
-Waiting for teacher: [IDs]
-REPLACE [ID]: [full row]
+Waiting for teacher: [rows]
+REPLACE [ID]: [full mistake row]
 Study row: [full row]
-STATE DELTA: [lines]
+STATE BLOCK: [full 12 lines]
 ## REFUSE IF
-Different state version or evidence unavailable.
-<!-- BEGIN SCHEMA v2 KERNEL -->
-Schema version: v2. Dates are ISO YYYY-MM-DD. "+N days" means N calendar days. Always show each date computation as `YYYY-MM-DD + N = YYYY-MM-DD`.
-IDs: mistakes M-001 math, E-001 economics, A-001 accounting; teacher questions Q-001 (global counter). Take the next number from the `Next IDs` line of the STATE BLOCK, never from the highest ID in a partial paste. After creating IDs, output the updated `Next IDs` line. If no STATE BLOCK is pasted, ask for it; never silently start at 001.
-Pack items per subject folder: EX-01 example, T-01 held-out test, R-01 method rule, G-01 glossary term (counters live in the subject README, which I paste when ingesting). Outside their folder, prefix with the folder: math/EX-03.
+TODAY/state missing or evidence unavailable.
+
+<!-- BEGIN SCHEMA v3 KERNEL -->
+Schema version: v3. TODAY comes only from an INPUTS line `TODAY: YYYY-MM-DD` that I type. Never guess or infer it. If absent, ask for it in the first reply and STOP.
+Dates are ISO YYYY-MM-DD. "+N days" means calendar days. Month lengths: Jan 31, Feb 28 or 29, Mar 31, Apr 30, May 31, Jun 30, Jul 31, Aug 31, Sep 30, Oct 31, Nov 30, Dec 31. Leap year: divisible by 4, except centuries not divisible by 400. Compute date+N by listing rolled months, e.g. `2028-02-27 + 3 = 2028-03-01 (Feb has 29: 28,29, then Mar 1)`.
+IDs: mistakes M-001 math, E-001 economics, A-001 accounting; teacher questions Q-001 global. Take next from STATE BLOCK Next IDs only, never partial logs. After creating IDs, output updated Next IDs. No state: ask; never silently start 001.
+Pack IDs: EX-01 example, T-01 test, R-01 rule, G-01 glossary; counters in pasted subject README. Outside folder, prefix subject (math/EX-03).
 TEACHER QUESTION ROW: Q-nnn | Date | Subject | About (R-xx, M-xxx or lesson ref) | Question | Answer | Answered
-Banner: begin every solved exercise with `UNCALIBRATED: style not yet verified against my teacher.` when the subject's Calibration entry is not READY, or when the `AI:` line differs from the AI in this chat (ask me "Which AI is this chat?" in the first reply if the INPUTS do not say).
-STATE COMPUTATION (KIT DEFAULT): Due review IDs and Overconfidence flags are computed ONLY from the mistake/study rows pasted in this chat; if none are pasted write `unknown (log not pasted)`. Overconfidence flags = OVERCONFIDENT study rows dated within 7 days up to and including Date. Top 3 weaknesses = the 3 most frequent (Category, Chapter) pairs among pasted mistake rows with Status ≠ MASTERED; ties go to the most recent Logged.
+Banner: every solved exercise starts `UNCALIBRATED: style not yet verified against my teacher.` when subject Calibration is not READY or AI line differs from this chat. If AI missing, ask which AI is this chat.
+STATE COMPUTATION (KIT DEFAULT): derive due IDs and overconfidence only from pasted rows; with none write `unknown (log not pasted)`. Overconfidence = OVERCONFIDENT rows dated in last 7 days through TODAY; ignore CALIBRATION rows. Top 3 = most frequent (Category, Chapter) among pasted mistakes not MASTERED; ties most recent Logged.
+Language: replies use LANGUAGE; method terms, theorem names, formulas, notation and headings stay exactly as pasted and are never translated; Darija only for explanation sentences; terms absent from sources are [GENERAL] and listed for glossary.
 STATE BLOCK (12 lines, this order):
-Schema version: v2
-Date: YYYY-MM-DD
+Schema version: v3
+Date: TODAY
 AI: [the AI the Calibration entries were earned with]
 Subject focus: [subject]
 Current chapter: [chapter]
-Calibration: math [X/3 | READY | n/a] | economics [X/3 | READY | n/a] | accounting [X/3 | READY | n/a]
-Due review IDs: [max 5 IDs in review order, then "+N more", or none, or unknown]
+Calibration: math [X/3 | READY | n/a (results not pasted)] | economics [X/3 | READY | n/a (results not pasted)] | accounting [X/3 | READY | n/a (results not pasted)]
+Due review IDs: [max 5 DUE IDs in review order, then "+N more", or none, or unknown]
 Next IDs: M-[nnn] | E-[nnn] | A-[nnn] | Q-[nnn]
 Top 3 weaknesses: [Category + Chapter, three items]
 Overconfidence flags last 7 days: [count or unknown]
 Open teacher questions: [Q-ids or none]
 Next action: [one action]
-If a pasted STATE BLOCK shows another schema version, stop and say so.
-<!-- END SCHEMA v2 KERNEL -->
-<!-- BEGIN SCHEMA v2 MISTAKES -->
-MISTAKE ROW (13 fields, this order, pipe-separated):
+If pasted state has another schema version, stop and say so.
+<!-- END SCHEMA v3 KERNEL -->
+
+<!-- BEGIN SCHEMA v3 MISTAKES -->
+MISTAKE ROW (13 fields, pipe-separated):
 ID | Logged | Subject | Chapter | Exercise ref | Category | What I did | Correct rule | Last review | Next review | Streak | Lapses | Status
-- One row per mistake, updated in place. A review returns the full row labelled `REPLACE M-003`. `Logged` never changes.
-- Correct rule = evidence citation (e.g. `math/EX-03 step 2`, `official correction line 4`) or `TO CONFIRM WITH MY TEACHER`.
+- One row per mistake, updated in place. Review returns full row labelled `REPLACE M-003`. Logged never changes.
+- Correct rule = evidence citation (e.g. `math/EX-03 L2`, `official correction line 4`) or `TO CONFIRM WITH MY TEACHER`.
 - Exercise ref = EX-xx, T-xx, or paper name + question. Last review = date or `-`.
-- Status: due | MASTERED | LEECH | BLOCKED
-BLOCKED: if Correct rule is `TO CONFIRM WITH MY TEACHER`, Status = BLOCKED, Next `-`. Create a Q row. BLOCKED rows are excluded from due lists and reviews. When my teacher answers, replace Correct rule, set Status due, and Next = answer date + 1 day.
+- Status: active | MASTERED | LEECH | BLOCKED. DUE is computed: Status active and Next ≤ TODAY. OVERDUE = Next < TODAY.
 CATEGORY (first match wins):
-1. misread: my work answers a different question than the statement asks, or copies a number/sign from the statement wrongly.
-2. concept: the rule, definition, theorem or formula I used is wrong or missing, even if my arithmetic is right.
-3. calculation: right rule, execution slip (arithmetic, algebra, sign, copying my own line).
-4. method-or-presentation: final answer correct, but step order, justification or notation differs from the official correction.
-DUPLICATE CHECK before creating a row: same Subject + Chapter + Category + same Correct rule as an existing row means no new row. When Correct rule is TO CONFIRM, compare What I did instead. Apply "wrong review" to the existing row; if it was MASTERED it becomes due again. If no log is pasted, write DUPLICATE CHECK SKIPPED.
-NEW ROW: Streak 0, Lapses 0, Last review `-`, Next = Logged + 1 day (KIT DEFAULT).
-CORRECT review on date D (KIT DEFAULT intervals): Streak+1, Last review = D. New Streak 1 → Next D+3; 2 → D+7; 3 → D+14; 4 → Status MASTERED, Next `-`.
-WRONG or PARTIAL review on D: Streak 0, Lapses+1, Last review D, Next D+1. If Lapses ≥ 3 → Status LEECH, Next `-`, and output a TEACHER QUESTION ROW with the next Q-nnn.
-Review order (KIT DEFAULT): overdue first (oldest Next first), then Next = today, then lowest Streak. Max 5 items per session. Intervals always count from the review date, even when overdue.
-<!-- END SCHEMA v2 MISTAKES -->
-<!-- BEGIN SCHEMA v2 STUDY -->
+1. misread: answers different question or copies a number/sign wrongly from statement.
+2. concept: rule/definition/theorem/formula wrong or missing, even if arithmetic right.
+3. calculation: right rule, execution slip (arithmetic, algebra, sign, copying own line).
+4. method-or-presentation: final answer correct but order, justification or notation differs from official correction.
+DUPLICATE CHECK: same Subject + Chapter + Category + Correct rule means no new row. If Correct rule is TO CONFIRM, compare What I did instead. Apply wrong review to existing; MASTERED returns active. If no log pasted, write DUPLICATE CHECK SKIPPED.
+NEW: Streak 0, Lapses 0, Last review `-`, Next = Logged + 1 day (KIT DEFAULT).
+CORRECT review on D (KIT DEFAULT): Streak+1, Last review D. New streak 1→Next D+3; 2→D+7; 3→D+14; 4→MASTERED, Next `-`.
+WRONG or PARTIAL on D: Streak 0, Lapses+1, Last review D, Next D+1. Lapses ≥3→LEECH, Next `-`, output TEACHER QUESTION ROW using next Q-nnn.
+BLOCKED: Correct rule `TO CONFIRM WITH MY TEACHER`; Status BLOCKED, Next `-`; create Q row. Exclude BLOCKED from due/reviews. Teacher answer on D: linked BLOCKED row→replace rule with answer evidence, active, Streak 0, Next = D+1. Show `D + 1 = date`.
+TEACHER ANSWER for linked LEECH on D: keep rule unless answer changes it; active, Streak 0, Lapses 0, Next = D+1. Show `D + 1 = date`. Q Answered = D.
+Review order (KIT DEFAULT): DUE overdue first (oldest Next), then due today, then lowest Streak. Max 5 per session. Intervals from review date.
+<!-- END SCHEMA v3 MISTAKES -->
+
+<!-- BEGIN SCHEMA v3 STUDY -->
 STUDY ROW: Date | Subject | Chapter | Mode | Exercise ref | Confidence 1-5 | Result | Calibration flag | Mistake IDs
 Mode: LEARN | PRACTICE | CORRECT | REVIEW | EXAM | QUIZ | CALIBRATION.
-Confidence is given BEFORE the correction is shown.
-Result is judged against the official correction only, per exercise, using A-D: A final answers correct; B steps follow the teacher-example order; C required justifications present; D notation/presentation matches.
-full = A, B, C, D all pass on every question. miss = A fails on every question. partial = anything else.
-No official correction available: Result = unverified, Calibration flag = n/a, and it is never logged as full.
-Flag: confidence ≥4 and partial/miss = OVERCONFIDENT; confidence ≤2 and full = UNDERCONFIDENT; otherwise OK.
-Mistake IDs = IDs created or reviewed in this row, or `-`.
-Mode REVIEW and QUIZ rows are judged against the row's Correct rule evidence (REVIEW) or the quiz key (QUIZ), not an official correction; the Calibration flag is computed normally if I gave a confidence, else n/a.
-<!-- END SCHEMA v2 STUDY -->
+Confidence before correction.
+Result against official correction per exercise using A-D: A final answers; B step order; C required justifications; D notation/presentation.
+full = all A-D pass on every question. miss = A fails every question. partial = anything else.
+No official correction: Result unverified, flag n/a; never full.
+Flag: confidence ≥4 and partial/miss=OVERCONFIDENT; confidence ≤2 and full=UNDERCONFIDENT; else OK.
+Mistake IDs created/reviewed or `-`.
+REVIEW and QUIZ judged against Correct rule evidence or quiz key, not official correction; compute flag normally if confidence given, else n/a.
+CALIBRATION: Confidence `-`, flag `n/a`, Result = AI A-D outcome word full|partial|miss. Exclude these rows from Overconfidence flags. Calibration per (AI, subject).
+<!-- END SCHEMA v3 STUDY -->

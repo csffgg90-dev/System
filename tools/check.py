@@ -1,50 +1,62 @@
 #!/usr/bin/env python3
-"""Boring static checks for generated Markdown and date fixtures."""
+"""Static prompt, Markdown, path and date-fixture checks; Python standard library only."""
 from pathlib import Path
 import datetime as dt
+import re
 import subprocess
 import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-HEADINGS = ["## ROLE", "## INPUTS", "## STEPS", "## OUTPUT FORMAT", "## REFUSE IF"]
+HEADINGS = ("## ROLE", "## INPUTS", "## STEPS", "## OUTPUT FORMAT", "## REFUSE IF")
+
+def fixture_result(date, streak, result):
+    day = dt.date.fromisoformat(date)
+    if result == "new":
+        return "active", day + dt.timedelta(days=1)
+    if result == "leech":
+        return "LEECH", None
+    if result == "wrong":
+        return "active", day + dt.timedelta(days=1)
+    new_streak = int(streak) + 1
+    if new_streak >= 4:
+        return "MASTERED", None
+    gap = {1: 3, 2: 7, 3: 14}[new_streak]
+    return "active", day + dt.timedelta(days=gap)
 
 def main():
-    with tempfile.TemporaryDirectory() as td:
-        subprocess.run([sys.executable, str(ROOT / "tools" / "build.py"), "--out", td], check=True)
-        generated = Path(td) / "prompts"
-        for p in (ROOT / "prompts").glob("*.md"):
-            if not (generated / p.name).exists() or p.read_text(encoding="utf-8") != (generated / p.name).read_text(encoding="utf-8"):
-                raise SystemExit(f"prompt diff: {p}")
-    for p in (ROOT / "prompts").glob("*.md"):
-        text = p.read_text(encoding="utf-8")
-        cap = 5500 if p.name == "session-starter.md" else 7500
+    with tempfile.TemporaryDirectory() as temp:
+        subprocess.run([sys.executable, str(ROOT / "tools" / "build.py"), "--out", temp], check=True)
+        for prompt in (ROOT / "prompts").glob("*.md"):
+            built = Path(temp) / "prompts" / prompt.name
+            if not built.exists() or built.read_text(encoding="utf-8") != prompt.read_text(encoding="utf-8"):
+                raise SystemExit("generated prompt differs: " + str(prompt))
+    for prompt in (ROOT / "prompts").glob("*.md"):
+        text = prompt.read_text(encoding="utf-8")
+        cap = 4100 if prompt.name == "session-starter.md" else 7500
         if len(text) > cap or any(h not in text for h in HEADINGS):
-            raise SystemExit(f"prompt cap/headings: {p}")
-        if "STATE DELTA" in text or "Status = due" in text:
-            raise SystemExit(f"obsolete schema text: {p}")
-    for p in ROOT.rglob("*.md"):
-        text = p.read_text(encoding="utf-8")
-        for path in __import__("re").findall(r"`((?:docs|prompts|templates|progress|subjects|tests|src|tools)/[^\s`]+)`", text):
-            if not (ROOT / path.rstrip(".,;:")).exists():
-                raise SystemExit(f"broken path {p}: {path}")
+            raise SystemExit("prompt headings/cap: " + str(prompt))
+        if "STATE DELTA" in text or re.search(r"Status\s*[=:|]\s*due\b", text):
+            raise SystemExit("obsolete state/status term: " + str(prompt))
+    for md in ROOT.rglob("*.md"):
+        text = md.read_text(encoding="utf-8")
+        for link in re.findall(r"`((?:docs|prompts|templates|progress|subjects|tests|src|tools)/[^\s`]+)`", text):
+            if not (ROOT / link.rstrip(".,;:")).exists():
+                raise SystemExit("broken path " + str(md) + ": " + link)
         lines = text.splitlines()
         for i, line in enumerate(lines):
             if line.strip().startswith("|") and (i == 0 or not lines[i-1].strip().startswith("|")):
-                if i + 1 >= len(lines) or not __import__("re").match(r"^\|[\s:|-]+\|?$", lines[i+1].strip()):
-                    raise SystemExit(f"table separator missing: {p}:{i+1}")
+                if i + 1 >= len(lines) or not re.match(r"^\|[\s:|-]+\|?$", lines[i+1].strip()):
+                    raise SystemExit("table separator missing: " + str(md))
     fixture = ROOT / "tests" / "fixtures" / "dates.tsv"
     for row in fixture.read_text(encoding="utf-8").splitlines()[1:]:
-        scenario, date, streak, result, status, next_date = row.split("\t")
-        d = dt.date.fromisoformat(date)
-        if result == "wrong":
-            want = d + dt.timedelta(days=1)
-        elif result == "correct" and int(streak) < 4:
-            gap = {0: 3, 1: 3, 2: 7, 3: 14}.get(int(streak), 1)
-            want = d + dt.timedelta(days=gap)
-        else:
-            want = None
-        actual = "-" if want is None else want.isoformat()
-        print(("PASS" if (actual == next_date and (status != "MASTERED" or actual == "-")) else "FAIL") + " " + scenario)
+        scenario, date, streak, result, status, expected = row.split("\t")
+        actual_status, actual_day = fixture_result(date, streak, result)
+        actual = "-" if actual_day is None else actual_day.isoformat()
+        ok = actual_status == status and actual == expected
+        print(("PASS " if ok else "FAIL ") + scenario)
+        if not ok:
+            raise SystemExit(1)
+
 if __name__ == "__main__":
     main()

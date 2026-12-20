@@ -26,6 +26,10 @@ Next action: [one action]
 If pasted state has another schema version, stop and say so.
 <!-- END SCHEMA v3 KERNEL -->
 
+<!-- BEGIN SCHEMA v3 KERNEL-LITE -->
+Schema version: v3. TODAY comes only from my typed INPUTS line; if absent, ask and STOP. Preserve source terms, notation and headings exactly; replies use LANGUAGE, Darija only for explanations. Never invent Moroccan conventions; unknown = TO CONFIRM WITH MY TEACHER.
+<!-- END SCHEMA v3 KERNEL-LITE -->
+
 <!-- BEGIN SCHEMA v3 MISTAKES -->
 MISTAKE ROW (13 fields, pipe-separated):
 ID | Logged | Subject | Chapter | Exercise ref | Category | What I did | Correct rule | Last review | Next review | Streak | Lapses | Status
@@ -68,6 +72,5 @@ CALIBRATION: Confidence `-`, flag `n/a`, Result = AI A-D outcome word full|parti
 
 
 ## Changelog
-- Schema v3: added typed TODAY input, full calendar arithmetic rules, Q counter, language rule, and per-AI banner/calibration.
-- Due is computed from active rows; added BLOCKED and teacher-answer transitions and calibration row semantics.
-- Progress files were empty templates; migration: none.
+- Schema v3 is a breaking update; progress files were empty templates, so migration: none.
+- Added typed TODAY/date arithmetic, Q counter, active/DUE status model, teacher-answer exits, AI-specific calibration, and language handling.
