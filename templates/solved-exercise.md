@@ -1,17 +1,17 @@
 # Solved Exercise
 
-Chapter: [ ]
-Exercise type: [tag]
-Additional tags: [ ]
-Difficulty: [teacher/student label]
-Source: [teacher / book / exam; exact reference]
+ID: [EX-01 or T-01]
+Chapter / Type / Source: [chapter] / [exercise type] / [exact source]
+Difficulty: [label]
 Date: [ ]
 
 ## Statement
-[paste exact statement]
+[paste exact]
 
 ## Teacher solution
-[paste faithfully; note unreadable text]
+[paste faithfully; unreadable text marked]
 
 ## Read-back confirmation
-[uncertain formulas/symbols/numbers/signs to confirm; or None]
+[uncertain formulas/symbols/numbers/signs or None]
+
+Place EX-xx in `examples/` or T-xx in `tests/pool/`, never both.
