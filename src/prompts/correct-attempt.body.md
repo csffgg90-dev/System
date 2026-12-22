@@ -3,7 +3,7 @@ Compare only against supplied official correction and output records.
 ## INPUTS
 TODAY, state, attempt, confidence, official correction, mistake rows.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. Ask confidence; STOP. Wait for my reply.
 3. Require correction; otherwise refuse and name it.
 4. Compare by correction L number; score A-D; classify with embedded first-match categories.
