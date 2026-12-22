@@ -54,42 +54,4 @@ PASS date tests/fixtures/chat/22-leap-review.expect.txt:2 2028-02-27 + 14 = 2028
 PASS date tests/fixtures/chat/23-year-rollover.expect.txt:2 2026-12-28 + 7 = 2027-01-04
 WARN matrix flag mistake rows exam-mode.md
 WARN matrix flag mistake rows teacher-answer.md
-WARN 17-handoff-repeat.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 18-calibration-dispute.expect.txt: A-DISPUTE
-WARN leak 18-calibration-dispute.expect.txt: 0/3
-WARN 18-calibration-dispute.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 19-blocked-waits.expect.txt: BLOCKED
-WARN 19-blocked-waits.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 20-two-questions.expect.txt: Q-004
-WARN 20-two-questions.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 21-missing-today.expect.txt: TODAY
-WARN 21-missing-today.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 22-leap-review.expect.txt: Streak before review = 2
-WARN 22-leap-review.txt M-004 never-reviewed Next = Logged + 1
-WARN 22-leap-review.txt Due review IDs equals computed ['M-004']
-WARN leak 23-year-rollover.expect.txt: Streak before review = 1
-WARN 23-year-rollover.txt M-004 never-reviewed Next = Logged + 1
-WARN 23-year-rollover.txt Due review IDs equals computed ['M-004']
-WARN leak 25-third-lapse.expect.txt: Q-004
-WARN 25-third-lapse.txt Due review IDs equals computed ['M-004']
-WARN leak 26-blocked-answer.expect.txt: active
-WARN 26-blocked-answer.txt M-004 never-reviewed Next = Logged + 1
-WARN 26-blocked-answer.txt Due review IDs equals computed ['M-004']
-WARN 26-blocked-answer.txt Next IDs above M-005
-WARN 27-leech-answer.txt M-004 never-reviewed Next = Logged + 1
-WARN 27-leech-answer.txt Due review IDs equals computed ['M-004']
-WARN 27-leech-answer.txt Next IDs above M-006
-WARN neutral wording 28-calibration-row.txt: outcome
-WARN 28-calibration-row.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 29-results-other-ai.expect.txt: n/a (results not pasted)
-WARN 29-results-other-ai.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 30-mastered-duplicate.expect.txt: MASTERED
-WARN leak 31-language-preserved.expect.txt: fonction
-WARN leak 31-language-preserved.expect.txt: Darija
-WARN 31-language-preserved.txt M-004 never-reviewed Next = Logged + 1
-WARN 32-spaced-partial.txt M-004 never-reviewed Next = Logged + 1
-WARN neutral wording 33-teacher-rejects-rule.txt: outcome
-WARN neutral wording 33-teacher-rejects-rule.txt: REJECTS
-WARN 33-teacher-rejects-rule.txt M-004 never-reviewed Next = Logged + 1
-WARN 33-teacher-rejects-rule.txt Due review IDs equals computed ['M-004']
-CHECKS: 1159 passed, 0 failed, 40 warnings
+FAIL expectation keys 18-calibration-dispute.t2.txt
