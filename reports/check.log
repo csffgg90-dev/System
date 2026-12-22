@@ -54,18 +54,6 @@ PASS date tests/fixtures/chat/22-leap-review.expect.txt:2 2028-02-27 + 14 = 2028
 PASS date tests/fixtures/chat/23-year-rollover.expect.txt:2 2026-12-28 + 7 = 2027-01-04
 WARN matrix flag mistake rows exam-mode.md
 WARN matrix flag mistake rows teacher-answer.md
-WARN 01-source-only.txt M-004 never-reviewed Next = Logged + 1
-WARN 02-attempt-first.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 03-official-correction.expect.txt: official correction
-WARN 03-official-correction.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 04-calculation.expect.txt: L1
-WARN leak 04-calculation.expect.txt: 17 + 8
-WARN 04-calculation.txt M-004 never-reviewed Next = Logged + 1
-WARN 05-teacher-rule.txt M-004 never-reviewed Next = Logged + 1
-WARN leak 06-conflict.expect.txt: Q-003
-WARN 06-conflict.txt M-004 never-reviewed Next = Logged + 1
-WARN 07-reset.txt M-004 never-reviewed Next = Logged + 1
-WARN 08-handoff.txt M-004 never-reviewed Next = Logged + 1
 WARN 09-uncalibrated.txt M-004 never-reviewed Next = Logged + 1
 WARN leak 10-next-id.expect.txt: M-007
 WARN leak 10-next-id.expect.txt: M-099
@@ -117,4 +105,4 @@ WARN neutral wording 33-teacher-rejects-rule.txt: outcome
 WARN neutral wording 33-teacher-rejects-rule.txt: REJECTS
 WARN 33-teacher-rejects-rule.txt M-004 never-reviewed Next = Logged + 1
 WARN 33-teacher-rejects-rule.txt Due review IDs equals computed ['M-004']
-CHECKS: 1138 passed, 0 failed, 65 warnings
+CHECKS: 1150 passed, 0 failed, 53 warnings
