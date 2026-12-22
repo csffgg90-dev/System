@@ -4,6 +4,7 @@ Always paste `prompts/session-starter.md` first. Mode prompts depend on its KERN
 
 Default: aim for at most 6,000 words in a chat session, including your messages. This is a KIT DEFAULT planning guide, not a product limit. Check current free-plan limits and adjust.
 
+<!-- BEGIN GENERATED BUNDLE SIZES -->
 | Bundle | Characters | Approx tokens (chars/3.5, rounded up) | Note |
 |---|---:|---:|---|
 | `math-learn.md` | 5239 | 1497 | KIT DEFAULT estimate. |
@@ -24,6 +25,7 @@ Default: aim for at most 6,000 words in a chat session, including your messages.
 | `management_accounting-review.md` | 9556 | 2731 | KIT DEFAULT estimate. |
 | `management_accounting-exam.md` | 9343 | 2670 | KIT DEFAULT estimate. |
 | `management_accounting-calibration.md` | 7718 | 2206 | KIT DEFAULT estimate. |
+<!-- END GENERATED BUNDLE SIZES -->
 
 Trim unrelated chapters, duplicate examples, old log rows, and long core explanations first. Keep the task, relevant lesson, closest examples, and official correction when correcting.
 
