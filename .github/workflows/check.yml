@@ -33,4 +33,8 @@ jobs:
           tmp="$(mktemp -d)"
           python tools/build.py --out "$tmp"
       - name: Run checks
-        run: set -o pipefail; python tools/check.py | tail -n 25
+        run: |
+          python tools/check.py > check.log && status=0 || status=$?
+          grep '^WARN' check.log | cut -c1-220 | sort
+          tail -n 2 check.log
+          exit $status
