@@ -83,9 +83,10 @@ def build(out):
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_text(content, encoding="utf-8")
     budget = (ROOT / "docs" / "context-budget.md").read_text(encoding="utf-8")
-    table = bundle_sizes(bundles)
-    budget = replace_marked(budget, "<!-- BEGIN GENERATED BUNDLE SIZES -->",
-                            "<!-- END GENERATED BUNDLE SIZES -->", table)
+    begin = "<!-- BEGIN GENERATED BUNDLE SIZES -->"
+    end = "<!-- END GENERATED BUNDLE SIZES -->"
+    table = begin + "\n" + bundle_sizes(bundles) + "\n" + end
+    budget = replace_marked(budget, begin, end, table)
     dest = out / "docs" / "context-budget.md"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(budget, encoding="utf-8")
