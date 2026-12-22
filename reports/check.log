@@ -1,21 +1,22 @@
-PASS date bundles/math-exam.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/economics-correct.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/management_accounting-correct.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date prompts/session-starter.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/economics-practice.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/economics-review.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/economics-learn.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/economics-calibration.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date bundles/management_accounting-practice.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/management_accounting-review.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/management_accounting-calibration.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/math-correct.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date bundles/economics-exam.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date bundles/math-learn.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/economics-review.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/math-correct.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/economics-practice.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/math-practice.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/math-exam.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date bundles/management_accounting-learn.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/management_accounting-exam.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/math-practice.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/economics-correct.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date bundles/math-calibration.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/economics-calibration.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/management_accounting-calibration.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/management_accounting-correct.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/management_accounting-exam.md:23 2028-02-27 + 3 = 2028-03-01
+PASS date bundles/management_accounting-review.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date bundles/math-review.md:23 2028-02-27 + 3 = 2028-03-01
-PASS date bundles/economics-learn.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date docs/schemas.md:7 2028-02-27 + 3 = 2028-03-01
 PASS date docs/schemas.md:67 2026-01-30 + 7 = 2026-02-06
 PASS date docs/schemas.md:68 2026-02-27 + 14 = 2026-03-13
@@ -27,7 +28,6 @@ PASS date docs/smoke-test.md:29 2026-12-28 + 7 = 2027-01-04
 PASS date docs/smoke-test.md:30 2026-01-31 + 1 = 2026-02-01
 PASS date docs/smoke-test.md:30 2026-01-31 + 3 = 2026-02-03
 PASS date docs/smoke-test.md:32 2026-04-30 + 1 = 2026-05-01
-PASS date prompts/session-starter.md:23 2028-02-27 + 3 = 2028-03-01
 PASS date src/blocks/kernel.md:4 2028-02-27 + 3 = 2028-03-01
 PASS date tests/fixtures/README.md:7 2026-01-31 + 1 = 2026-02-01
 PASS date tests/fixtures/README.md:8 2026-01-31 + 3 = 2026-02-03
@@ -45,49 +45,15 @@ PASS date tests/fixtures/README.md:21 2026-03-02 + 1 = 2026-03-03
 PASS date tests/fixtures/README.md:22 2026-04-30 + 1 = 2026-05-01
 PASS date tests/fixtures/README.md:22 2026-12-31 + 1 = 2027-01-01
 PASS date tests/fixtures/README.md:23 2028-02-27 + 14 = 2028-03-12
-PASS date tests/fixtures/chat/23-year-rollover.expect.txt:2 2026-12-28 + 7 = 2027-01-04
-PASS date tests/fixtures/chat/22-leap-review.expect.txt:2 2028-02-27 + 14 = 2028-03-12
 PASS date tests/fixtures/chat/26-blocked-answer.expect.txt:2 2026-04-30 + 1 = 2026-05-01
+PASS date tests/fixtures/chat/12-streak-three.expect.txt:3 2026-02-27 + 14 = 2026-03-13
 PASS date tests/fixtures/chat/24-jan-boundary.expect.txt:2 2026-01-31 + 1 = 2026-02-01
 PASS date tests/fixtures/chat/24-jan-boundary.expect.txt:3 2026-01-31 + 3 = 2026-02-03
 PASS date tests/fixtures/chat/11-streak-two.expect.txt:3 2026-01-30 + 7 = 2026-02-06
-PASS date tests/fixtures/chat/12-streak-three.expect.txt:3 2026-02-27 + 14 = 2026-03-13
-WARN matrix flag study rows correct-attempt.md
-WARN matrix flag mistake rows session-wrapup.md
-WARN matrix flag study rows spaced-review.md
-WARN case 01 uses consecutive turn files
-WARN case 02 uses consecutive turn files
-WARN case 03 uses consecutive turn files
-WARN case 04 uses consecutive turn files
-WARN case 05 uses consecutive turn files
-WARN case 06 uses consecutive turn files
-WARN case 07 uses consecutive turn files
-WARN case 08 uses consecutive turn files
-WARN case 09 uses consecutive turn files
-WARN case 10 uses consecutive turn files
-WARN case 11 uses consecutive turn files
-WARN case 12 uses consecutive turn files
-WARN case 13 uses consecutive turn files
-WARN case 14 uses consecutive turn files
-WARN case 15 uses consecutive turn files
-WARN case 16 uses consecutive turn files
-WARN case 17 uses consecutive turn files
-WARN case 18 uses consecutive turn files
-WARN case 19 uses consecutive turn files
-WARN case 20 uses consecutive turn files
-WARN case 21 uses consecutive turn files
-WARN case 22 uses consecutive turn files
-WARN case 23 uses consecutive turn files
-WARN case 24 uses consecutive turn files
-WARN case 25 uses consecutive turn files
-WARN case 26 uses consecutive turn files
-WARN case 27 uses consecutive turn files
-WARN case 28 uses consecutive turn files
-WARN case 29 uses consecutive turn files
-WARN case 30 uses consecutive turn files
-WARN case 31 uses consecutive turn files
-WARN case 32 uses consecutive turn files
-WARN case 33 uses consecutive turn files
+PASS date tests/fixtures/chat/22-leap-review.expect.txt:2 2028-02-27 + 14 = 2028-03-12
+PASS date tests/fixtures/chat/23-year-rollover.expect.txt:2 2026-12-28 + 7 = 2027-01-04
+WARN matrix flag mistake rows exam-mode.md
+WARN matrix flag mistake rows teacher-answer.md
 WARN 01-source-only.txt M-004 never-reviewed Next = Logged + 1
 WARN 02-attempt-first.txt M-004 never-reviewed Next = Logged + 1
 WARN leak 03-official-correction.expect.txt: official correction
@@ -151,4 +117,4 @@ WARN neutral wording 33-teacher-rejects-rule.txt: outcome
 WARN neutral wording 33-teacher-rejects-rule.txt: REJECTS
 WARN 33-teacher-rejects-rule.txt M-004 never-reviewed Next = Logged + 1
 WARN 33-teacher-rejects-rule.txt Due review IDs equals computed ['M-004']
-CHECKS: 1104 passed, 0 failed, 99 warnings
+CHECKS: 1138 passed, 0 failed, 65 warnings
