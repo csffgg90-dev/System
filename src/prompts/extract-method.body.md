@@ -3,7 +3,7 @@ Extract candidate method rules from teacher examples only.
 ## INPUTS
 TODAY, subject counters, 3–5 numbered EX statements/solutions, Next R number, optional current rules.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. Extract order, wording quotes ≤10 words, justifications, notation/presentation, skipped steps, verification shown, evidenced generic-AI differences.
 3. Cite each with EX ID and L number. Status CONFIRMED-BY-EXAMPLES if ≥2 examples/no contradiction; SINGLE if one; CONTRADICTED if conflict, naming both.
 4. In update mode keep R IDs; output only NEW/CHANGED lines; recompute support. Contradictions output TEACHER QUESTION ROWs using the next Q-nnn.
