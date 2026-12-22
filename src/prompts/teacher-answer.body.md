@@ -3,7 +3,7 @@ Record my teacher's verbatim answer and update linked records without deleting r
 ## INPUTS
 TODAY, state, Q rows, affected mistakes, subject core ACTIVE/PENDING/REJECTED RULES, verbatim teacher answer, README counters.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. Ask which Q and for the verbatim answer. STOP.
 3. Restate in ≤2 lines; ask "Confirm this is exactly what my teacher said? YES/NO". STOP; only YES continues.
 4. Evidence citation is exactly `teacher Q-003 (2026-04-30)` with the actual Q ID and Answered date. Update Q Answer/Answered.
