@@ -6,9 +6,30 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - run: set -o pipefail; python tools/check.py | tail -n 20
+      - name: Build and commit generated files (push)
+        if: github.event_name == 'push'
+        run: |
+          python tools/build.py
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore: regenerate prompts, bundles, schemas [skip ci]"
+            git push
+          fi
+      - name: Build to temporary directory (pull request)
+        if: github.event_name == 'pull_request'
+        run: |
+          tmp="$(mktemp -d)"
+          python tools/build.py --out "$tmp"
+      - name: Run checks
+        run: set -o pipefail; python tools/check.py | tail -n 25
