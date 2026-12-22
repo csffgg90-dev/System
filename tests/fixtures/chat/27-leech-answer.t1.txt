@@ -1,0 +1,3 @@
+MODE TEACHER-ANSWER; AI ChatGPT
+Q-003 | 2026-12-30 | math | FIXTURE | verify | - | -
+M-006 | 2026-12-30 | math | FIXTURE | EX-01 | concept | unknown | FIXTURE RULE: old | 2026-12-30 | - | 0 | 3 | LEECH

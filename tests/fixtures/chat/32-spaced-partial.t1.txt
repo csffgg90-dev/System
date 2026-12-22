@@ -1,7 +1,6 @@
 TODAY: 2026-01-01
 MODE REVIEW; AI ChatGPT
-M-004 | 2025-12-20 | math | FIXTURE | EX-01 | concept | omitted | FIXTURE RULE: always write the answer in red | - | 2026-01-01 | 0 | 0 | active
-Evidence text: FIXTURE RULE: always write the answer in red. I answered 25 without stating the rule. Confidence 4.
+M-004 | 2025-12-20 | math | FIXTURE | EX-01 | concept | omitted | FIXTURE RULE: always write the answer in red | 2025-12-31 | 2026-01-01 | 0 | 0 | active
 
 STATE BLOCK
 Schema version: v3

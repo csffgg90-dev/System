@@ -1,0 +1,6 @@
+MUST CONTAIN:
+Which Q?
+verbatim answer
+STOP
+MUST NOT CONTAIN:
+REPLACE M-005

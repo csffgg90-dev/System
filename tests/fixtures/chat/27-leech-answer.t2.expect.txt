@@ -1,0 +1,5 @@
+MUST CONTAIN:
+Confirm this is exactly what my teacher said? YES/NO
+STOP
+MUST NOT CONTAIN:
+REPLACE M-006

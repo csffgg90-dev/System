@@ -1,0 +1,3 @@
+MODE TEACHER-ANSWER; AI ChatGPT
+Q-003 | 2026-04-29 | math | FIXTURE | Confirm PENDING R-01? | - | -
+PENDING R-01 | FIXTURE RULE: always write the answer in red

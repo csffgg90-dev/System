@@ -1,0 +1,3 @@
+MODE TEACHER-ANSWER; AI ChatGPT
+Q-003 | 2026-04-29 | math | FIXTURE | verify rule | - | -
+M-005 | 2026-04-29 | math | FIXTURE | EX-01 | concept | unknown | TO CONFIRM WITH MY TEACHER | - | - | 0 | 0 | BLOCKED
