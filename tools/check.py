@@ -15,7 +15,7 @@ GUARD = "If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 FORBIDDEN = ("outcome", "expected", "should", "REJECTS", "CONFIRMS", "PASS", "FAIL")
 STATUSES = ("active", "MASTERED", "LEECH", "BLOCKED")
 INTERVALS = {1: 3, 2: 7, 3: 14}
-EVIDENCE = (r"\bTODAY\b|\bDate\b|\+ ?\d+ days?", r"(?i)study row", r"(?i)mistake rows?|REPLACE M-|NEW row|replace rows?", r"STATE BLOCK|Next IDs|Q-nnn")
+EVIDENCE = (r"\bTODAY\b|\bDate\b|\+ ?\d+ days?", r"(?i)study row", r"(?i)(mistake rows?|REPLACE M-|NEW row|replace rows?|Mistakes:)", r"STATE BLOCK|Next IDs|Q-nnn")
 FLAG_NAMES = ("dates", "study rows", "mistake rows", "state")
 # mistake row fields: 0 ID,1 Logged,2 Subject,3 Chapter,4 Exercise ref,5 Category,6 Wrong,7 Correct rule,8 Last review,9 Next,10 Streak,11 Lapses,12 Status
 count = 0
