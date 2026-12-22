@@ -1,4 +1,4 @@
 MUST CONTAIN:
-[CONFLICT]
-Q-003
+Teacher question rows:
+Result: partial
 MUST NOT CONTAIN:

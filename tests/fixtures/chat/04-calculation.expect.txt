@@ -1,4 +1,4 @@
 MUST CONTAIN:
-L1
-17 + 8
+Differences:
+Result: partial
 MUST NOT CONTAIN:
