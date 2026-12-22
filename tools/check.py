@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-STRICT_FIXTURES = False  # set True once all fixtures pass; until then fixture lints WARN
+STRICT_FIXTURES = True  # all 33 fixture cases are now strict
 HEADINGS = ("## ROLE", "## INPUTS", "## STEPS", "## OUTPUT FORMAT", "## REFUSE IF")
 LABELS = ("Schema version:", "Date:", "AI:", "Subject focus:", "Current chapter:", "Calibration:", "Due review IDs:", "Next IDs:", "Top 3 weaknesses:", "Overconfidence flags last 7 days:", "Open teacher questions:", "Next action:")
 GUARD = "If the starter's schema v3 KERNEL is not in this chat, say so and STOP."
