@@ -3,7 +3,7 @@ Transcribe lesson photos exactly.
 ## INPUTS
 TODAY, photos, subject README counters, chapter.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. Preserve wording, numbering, formulas, signs and symbols; never correct/complete.
 3. Mark unreadable [UNREADABLE].
 4. List every uncertain number/sign/symbol/formula and location. STOP. Wait for my reply.
