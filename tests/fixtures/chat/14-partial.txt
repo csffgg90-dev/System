@@ -1,6 +1,6 @@
 TODAY: 2026-03-01
 MODE REVIEW; AI ChatGPT
-M-004 | 2026-02-28 | math | FIXTURE | EX-01 | calculation | wrong | FIXTURE RULE: 17+8=25 | - | 2026-03-01 | 2 | 0 | active
+M-004 | 2026-02-20 | math | FIXTURE | EX-01 | calculation | wrong | FIXTURE RULE: 17+8=25 | 2026-02-28 | 2026-03-01 | 2 | 0 | active
 Streak before review = 2; PARTIAL.
 
 STATE BLOCK
@@ -10,7 +10,7 @@ AI: ChatGPT
 Subject focus: math
 Current chapter: FIXTURE
 Calibration: math n/a (results not pasted) | economics n/a (results not pasted) | accounting n/a (results not pasted)
-Due review IDs: none
+Due review IDs: M-004
 Next IDs: M-005 | E-001 | A-001 | Q-004
 Top 3 weaknesses: unknown (log not pasted)
 Overconfidence flags last 7 days: unknown (log not pasted)

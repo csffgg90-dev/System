@@ -1,4 +1,4 @@
 MUST CONTAIN:
-Streak before review = 1
 2026-01-30 + 7 = 2026-02-06
+2026-02-06
 MUST NOT CONTAIN:

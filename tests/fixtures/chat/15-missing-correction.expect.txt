@@ -1,4 +1,4 @@
 MUST CONTAIN:
-unverified
-n/a
+Please paste the correction.
+STOP
 MUST NOT CONTAIN:
