@@ -9,7 +9,7 @@ AI: ChatGPT
 Subject focus: math
 Current chapter: FIXTURE
 Calibration: math n/a (results not pasted) | economics n/a (results not pasted) | accounting n/a (results not pasted)
-Due review IDs: none
+Due review IDs: M-004
 Next IDs: M-005 | E-001 | A-001 | Q-004
 Top 3 weaknesses: unknown (log not pasted)
 Overconfidence flags last 7 days: unknown (log not pasted)
@@ -23,4 +23,4 @@ FIXTURE Q ROW
 Q-003 | 2025-12-20 | math | FIXTURE | Confirm fixture source? | - | -
 
 FIXTURE MISTAKE ROW
-M-004 | 2028-02-27 | math | FIXTURE | EX-01 | calculation | 17+8=24 | FIXTURE RULE: 17+8=25 | - | 2028-02-27 | 2 | 0 | active
+M-004 | 2028-02-20 | math | FIXTURE | EX-01 | calculation | 17+8=24 | FIXTURE RULE: 17+8=25 | 2028-02-26 | 2028-02-27 | 2 | 0 | active

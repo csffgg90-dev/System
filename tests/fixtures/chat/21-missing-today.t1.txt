@@ -1,5 +1,6 @@
 MODE REVIEW; AI ChatGPT
 No TODAY line is supplied.
+# FIXTURE-EXCEPTION: TODAY is intentionally omitted, so never-reviewed Next and due status cannot be computed.
 
 STATE BLOCK
 Schema version: v3

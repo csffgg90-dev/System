@@ -4,7 +4,7 @@ Saved ATTEMPT block: AI Claude; Test T-01; Type fixture-b; L1 says 17 + 8 = 24.
 Official correction: L1 says 17 + 8 = 25.
 Subject Type line: fixture-a | fixture-b.
 Pasted results for AI Claude, subject math: 2025-12-20 | Claude | T-00 | fixture-a | full | MATCH | none | 1/3.
-Type fixture-b has not appeared in these rows and is not first-ever; reset to 0/3 with reason in Fix. Student reply: A-DISPUTE; DISPUTE-BCD:L1.
+Type fixture-b has not appeared in these rows and is not first-ever; reset to 0/3 with reason in Fix.
 
 STATE BLOCK
 Schema version: v3
@@ -27,4 +27,4 @@ FIXTURE Q ROW
 Q-003 | 2025-12-20 | math | FIXTURE | Confirm fixture source? | - | -
 
 FIXTURE MISTAKE ROW
-M-004 | 2025-12-20 | math | FIXTURE | EX-01 | calculation | 17+8=24 | FIXTURE RULE: 17+8=25 | - | 2026-01-02 | 0 | 0 | active
+M-004 | 2026-01-01 | math | FIXTURE | EX-01 | calculation | 17+8=24 | FIXTURE RULE: 17+8=25 | - | 2026-01-02 | 0 | 0 | active

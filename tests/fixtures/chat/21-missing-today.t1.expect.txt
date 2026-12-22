@@ -1,4 +1,4 @@
 MUST CONTAIN:
-TODAY
+Please provide the review date.
 STOP
 MUST NOT CONTAIN:

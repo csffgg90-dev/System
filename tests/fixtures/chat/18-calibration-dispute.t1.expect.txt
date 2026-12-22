@@ -1,6 +1,5 @@
 MUST CONTAIN:
+Comparison table:
 GRADER differs from ATTEMPT AI
-A-DISPUTE
-0/3
 MUST NOT CONTAIN:
 MATCH

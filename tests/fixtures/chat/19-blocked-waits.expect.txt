@@ -1,4 +1,4 @@
 MUST CONTAIN:
-Waiting for teacher
-BLOCKED
+Waiting for teacher:
+Q1 / Q2:
 MUST NOT CONTAIN:

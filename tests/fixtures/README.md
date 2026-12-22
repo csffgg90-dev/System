@@ -21,3 +21,5 @@ Fixtures contain kit logic only, no curriculum. Streak values are Streak before 
 | Wrong duplicate after mastery | 2026-03-02 + 1 = 2026-03-03 | active, Streak 0 |
 | Teacher answers | 2026-04-30 + 1 = 2026-05-01; 2026-12-31 + 1 = 2027-01-01 | active; LEECH lapses 0 |
 | Leap review; Streak before review = 2 | new streak 3; 2028-02-27 + 14 = 2028-03-12 | active, 3/0 |
+
+| Exception | 21-missing-today.t1.txt | TODAY intentionally omitted; no date-based Next/due validation is possible. |
