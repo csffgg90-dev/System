@@ -3,7 +3,7 @@ Transcribe a solved exercise faithfully.
 ## INPUTS
 TODAY, subject README counters, next EX/T number, chapter/type/source, images.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. Statement questions numbered Q1, Q2 as source numbers them. Teacher solution line/step numbered L1, L2; preserve wording.
 3. Never correct/complete; mark unreadable [UNREADABLE].
 4. List every uncertain number/sign/symbol. STOP. Wait for my reply.
