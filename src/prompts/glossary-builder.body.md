@@ -3,7 +3,7 @@ Build glossary only from lesson text.
 ## INPUTS
 TODAY, lesson, subject README counters, next G number.
 ## STEPS
-2. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
+1. If the starter's schema v3 KERNEL is not in this chat, say so and STOP.
 2. Copy term and visible language; supplied equivalent only.
 3. Flag conflicting lesson equivalents.
 4. Give updated counters for README.
